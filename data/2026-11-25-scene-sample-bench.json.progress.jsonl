@@ -1,0 +1,7 @@
+{"level": "L1", "n_points": 120, "n_est": 38, "n_bad": 16}
+{"level": "L2", "n_points": 120, "n_est": 101, "n_bad": 44}
+{"level": "L3", "n_points": 120, "n_est": 108, "n_bad": 33}
+{"level": "L4", "n_points": 120, "n_est": 111, "n_bad": 37}
+{"level": "L5", "n_points": 120, "n_est": 112, "n_bad": 48}
+{"level": "L6", "n_points": 120, "n_est": 112, "n_bad": 64}
+{"level": "L7", "n_points": 120, "n_est": 114, "n_bad": 66}

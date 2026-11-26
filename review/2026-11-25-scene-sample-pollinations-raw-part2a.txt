@@ -1,0 +1,26 @@
+**Factual / Logical Issues**
+
+1. **Table column mislabeling**  
+   In Table 3.3 the header includes a column titled “err7| | Qualifies”. The vertical bar “|err7| |” seems misplaced; it likely intended to be a single column named “err7” or “|err7|”. As written, the table appears to have one extra column, and the “No” entries under “Qualifies” cannot be matched to the preceding columns.
+
+2. **Inconsistent parenthetical in BEST candidate**  
+   The text states:  
+   *“The s=1.0 scan fails the same way — the best candidate is T=30 at 6.25% (1/16).”*  
+   The figure 6.25 % corresponds to 1 ÷ 16, so the parenthetical is technically correct, but it is not explained why 6.25 % equals 1/16: readers unfamiliar with the sample count might miss this relationship. The explanation is implicit rather than explicit, which can lead to confusion.
+
+3. **Unclear use of “pooling” terminology**  
+   In the sentence:  
+   *“Even with a wider ruler, the threshold is expensive and only covers the pooled band, not the single native-distance reading.”*  
+   The term “pooled band” has not been defined previously in the excerpt. Without a definition or earlier reference, it is unclear what distinguishes a “pooled band” from a “single native-distance reading,” making the claim difficult to evaluate.
+
+4. **Unquantified claim about “L6's 40 blooms”**  
+   The paragraph notes:  
+   *“L6's 40 blooms simply run large as a set, and +14.81% is what that looks like.”*  
+   No prior mention of “L6” or the 40‑blooms configuration is provided, and the figure +14.81 % is presented without context (e.g., it’s unclear whether this is a bias, an error rate, or something else). The reader cannot verify this claim against data because the requisite details are omitted.
+
+5. **Redundant statement about sample size**  
+   The phrase *“Almost all of the variance lives between scenes, not between measurements.”* is repeated conceptually in the subsequent sentence *“…is real, but it is not where most of the variance lives.”* The repetition does not add new information and may reflect a logical leap rather than a substantive point.
+
+---
+
+**Verdict:** NEEDS FIXES

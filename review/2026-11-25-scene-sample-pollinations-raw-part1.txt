@@ -1,0 +1,25 @@
+**Potential issues identified**
+
+1. **Statement of error rates for the “bad points” at s=1.0**  
+   *Quotation:* “Across the 56 scenes, err7 has median +3.99%, interquartile range 8.21 points, and 10 BAD points (17.86%).”  
+   *Why it’s problematic:*  
+   - The grid of 56 scenes with 8 scales each actually yields 448 points (56 × 8), not 56 points.  
+   - Later in the excerpt the author refines the discussion to “the ten bad points, in full: …” which suggests that the 10 BAD points are the only BAD points observed. However, the 17.86 % figure (10 out of 56) assumes a 1:1 mapping, yet 20.71 % of the points for seed 6218 are reported as the maximum error, indicating multiple error values per scene. Thus the calculation of the BAD rate is inconsistent with the data structure.  
+   - The text states “All ten are GREEN,” yet earlier it notes that a BAD point is defined as error > 10 %. The BAD points should therefore be RED, not GREEN. The author later explains that the disagreement guard was silent, but the classification should still reflect the magnitude of the error, not the guard status.  
+
+2. **Inconsistency in stating the “worst single error” while also saying “all ten are GREEN.”**  
+   *Quotation:* “The ten bad points, in full: seed 6218 at +20.71%, … 6217 at −13.00%. … all ten are GREEN.”  
+   *Why it’s problematic:*  
+   - The narrative says the ten points are “BAD” (error > 10 %) yet later classifies them as “GREEN.” This contradiction indicates either a misuse of terminology or a confusion between “BAD” (error classification) and “GREEN” (disagreement‑guard classification).  
+   - The text states that “the disagreement guard stays silent,” but there is no explicit mention that the error magnitude is irrelevant to the guard. The guard is based on disagreement, not absolute error. If disagreement is low, an error can still be “BAD” under the error threshold.  
+
+3. **Threshold rule’s handling of “retained count” and “BAD rate”**  
+   *Quotation:* “A threshold qualifies in the main band only if the retained points simultaneously show a BAD rate at most 5%, a p90 absolute error at most 10%, and a retained count of at least 30.”  
+   *Why it’s problematic:*  
+   - The rule requires the *retained count* of points *after* thresholding to be ≥ 30. However, the manuscript later says “the retained‑count floor was lowered to 10” when applying the rule to s=1.0 alone. This contradicts the earlier definition of the rule and suggests the rule is being altered post‑hoc.  
+   - The rule describes *p90 absolute error* but the data tables report *IQR* and *BAD rate* only. There is no evidence that the p90 absolute error was computed or that it satisfied the ≤ 10 % criterion. The omission of this metric from the results undermines the claim that the threshold rule was fully applied.  
+
+4. **Ambiguity around “upper-cluster median” and “upper-cluster count”**  
+   *Quotation:* “The only addition is bookkeeping: every per‑scene point now also records the upper‑cluster counts n_up7 / n_up3…”  
+   *Why it’s problematic:*  
+   - Earlier in the methods section, “The upper‑cluster median inverted to a

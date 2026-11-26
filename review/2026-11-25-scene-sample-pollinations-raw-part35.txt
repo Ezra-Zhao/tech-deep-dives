@@ -1,0 +1,16 @@
+**Identified issues (quoted directly from the text)**  
+
+1. **Exaggerated or unsupported claim about BLIND7’s failure**  
+   *“That is BLIND7's known failure — kernel 7 kills the buds, 2-means splits the bloom cluster — and it has nothing to do with counts.”*  
+   *Issue:* The sentence assigns a specific biological mechanism (“kills the buds”) to the algorithmic failure without referencing any experimental evidence or a cited study. It also declares the failure is entirely unrelated to counts, which is a strong claim that requires empirical backing.
+
+2. **Logical leap in conditioning on sample size**  
+   *“Conditioning on sample size makes it look worse, not better: among the 31 failure‑band points with n_up7 ≥ 22, the BAD rate is 96.77% (30/31) with median err7 +15.40%.”*  
+   *Issue:* The sentence jumps from a general observation (“conditioning makes it look worse”) to a highly specific statistic without explaining why the higher sample size would be expected to increase BAD. The relationship between sample size and performance trend should be reasoned or backed by a figure.
+
+3. **Unsubstantiated perfect correlation claim**  
+   *“At s=1.0, the ratio n_up7 to true blooms has median exactly 1.0, with 53 of 56 scenes matching count‑for‑count.”*  
+   *Issue:* Reporting a median of exactly 1.0 and an 94.6 % exact match rate is striking and suggests either a perfect scoring procedure or a rounding artifact. This level of precision should be accompanied by a note on how the counts were obtained and whether any thresholding was applied.
+
+4. **Inadequate justification for median dropping to 0.5**  
+   *“In the failure band, the
