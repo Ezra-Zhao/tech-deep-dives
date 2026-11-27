@@ -1,0 +1,11 @@
+[U1] scene 7111 done actual=34+20
+[U1] scene 7212 done actual=30+17
+[U1] scene 7313 done actual=37+21
+[U1] scene 7414 done actual=32+18
+[U1] refs_new={"m7": {"ref": 4082.0, "cal_upper_median": 1020.5, "n_cal_areas": 209}, "m3": {"ref": 4030.0, "cal_upper_median": 1007.5, "n_cal_areas": 209}, "raw": {"ref": 4128.0, "cal_upper_median": 1032.0, "n_cal_areas": 209}}
+[U2] scene 8111 done actual=35+19
+[U2] scene 8212 done actual=31+18
+[U2] scene 8313 done actual=36+20
+[U2] scene 8414 done actual=33+19
+[U2] refs_new={"m7": {"ref": 4124.0, "cal_upper_median": 1031.0, "n_cal_areas": 211}, "m3": {"ref": 4028.0, "cal_upper_median": 1007.0, "n_cal_areas": 211}, "raw": {"ref": 4140.0, "cal_upper_median": 1035.0, "n_cal_areas": 211}}
+DONE /home/hatch/workspace/your_files/顶刊技术文章/data/2026-11-26-full-recalibration-bench.json 12.5

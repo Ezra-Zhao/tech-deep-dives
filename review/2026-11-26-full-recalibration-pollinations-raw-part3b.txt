@@ -1,0 +1,5 @@
+1. “The recovery figures (87% versus 98%) carry no statistical ranking power” is too categorical without a stated uncertainty or power analysis. Four scales and two pools suggest limited evidence, but do not by themselves establish that the comparison has no statistical power.
+
+2. “Real field flowers have wider area distributions and larger between-plot center differences, so transfer bias should be more common in the field, not less” is an unsupported directional inference. Those differences could affect transfer bias, but the excerpt gives no evidence that they necessarily increase its frequency.
+
+3. “The direction of the recalibration benefit probably survives” is also an extrapolation from the simulator. The stated field differences do not establish that recalibration will still help, or in which direction, without field data or a model linking those differences to the measured benefit.

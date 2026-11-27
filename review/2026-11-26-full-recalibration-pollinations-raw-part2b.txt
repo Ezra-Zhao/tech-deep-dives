@@ -1,0 +1,3 @@
+1. “The −20% scale is the partial-fragmentation transition” and “fragments drag the upper median down” assert a cause, not just a pattern in the reported errors. The excerpt gives no evidence here that isolates fragmentation as the cause of the −20% result.
+
+2. “Recalibration did not cure cluster splitting” is stronger than the evidence described. The shifted U1 and U2 errors remain elevated, which is consistent with the failure band persisting, but the excerpt provides no direct measurement of cluster splitting to establish that diagnosis.

@@ -1,0 +1,3 @@
+1. “This batch of scenes grows its flowers about one size class larger” is not established by the references being 7–11% higher. The references show a difference in the estimators’ calibrated upper-cluster pixel-area statistic; they do not, by themselves, establish a one-size-class biological change.
+
+2. “The s=0.5 scale is a circular scale under FULL (error zero by construction)” is too broad if it means every s=0.5 observation or the reported mean error. The pooled calibration median is forced to correspond to ŝ = 0.5; individual frames, scenes, or their mean signed error need not be zero.
