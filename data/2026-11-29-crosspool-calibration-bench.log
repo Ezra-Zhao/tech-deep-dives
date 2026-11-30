@@ -1,0 +1,11 @@
+[X1] scene 21111 done actual=34+20
+[X1] scene 21212 done actual=30+17
+[X1] scene 21313 done actual=37+21
+[X1] scene 21414 done actual=32+18
+[X1] refs_new={"m7": {"ref": 3710.0, "cal_upper_median": 927.5, "n_cal_areas": 209}, "m3": {"ref": 3612.0, "cal_upper_median": 903.0, "n_cal_areas": 209}, "raw": {"ref": 3736.0, "cal_upper_median": 934.0, "n_cal_areas": 209}}
+[X2] scene 22111 done actual=35+19
+[X2] scene 22212 done actual=31+18
+[X2] scene 22313 done actual=36+20
+[X2] scene 22414 done actual=33+19
+[X2] refs_new={"m7": {"ref": 4170.0, "cal_upper_median": 1042.5, "n_cal_areas": 211}, "m3": {"ref": 4100.0, "cal_upper_median": 1025.0, "n_cal_areas": 211}, "raw": {"ref": 4192.0, "cal_upper_median": 1048.0, "n_cal_areas": 211}}
+DONE /home/hatch/workspace/your_files/顶刊技术文章/data/2026-11-29-crosspool-calibration-bench.json 6.9
