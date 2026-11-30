@@ -1,0 +1,2 @@
+{"pool": "V1", "refs_new": {"m7": {"ref": 4260.0, "cal_upper_median": 1065.0, "n_cal_areas": 209}, "m3": {"ref": 4184.0, "cal_upper_median": 1046.0, "n_cal_areas": 209}, "raw": {"ref": 4420.0, "cal_upper_median": 1105.0, "n_cal_areas": 209}}}
+{"pool": "V2", "refs_new": {"m7": {"ref": 3896.8, "cal_upper_median": 974.2, "n_cal_areas": 210}, "m3": {"ref": 3840.0, "cal_upper_median": 960.0, "n_cal_areas": 211}, "raw": {"ref": 3968.0, "cal_upper_median": 992.0, "n_cal_areas": 211}}}
