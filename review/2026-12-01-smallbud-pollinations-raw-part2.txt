@@ -1,0 +1,27 @@
+We need identify issues. Check arithmetic: 2 arms*11 G*6 rc*6 repeats = 792 yes. But stated each cell 6 repeats; dimensions 2*11*6*6=792.
+
+Full merge counts sum 229 yes. Proportions potentially events counts denominators per rc? each 2*11*6=132 trials, full merge count <=132. ≥900 fractions perhaps values infer integer: rc12 45 events, 0.511 =23/45 yes. rc15 54, .870=47/54. rc18 58 all. Fine.
+
+Major issue definition merged both one contour contains both centers. Yet per-flower correct/migrated/lost based contour label maybe okay.
+
+Single reference area claimed rc 9 disk area 222 while theoretical circle raster morphology plausible. Check compatibility merged area max? At rc6 standalone below floor but bridge could contribute.
+
+Potential logical issue r=11 "main arm r=11 (lower end interval)", control r15. 11-16 article perhaps unknown.
+
+"同一条 ≥120 轮廓同时含两花中心记全合并" contours can contain centers, even if contour label? Fine.
+
+Claim bridge circle color RGB? OpenCV BGR maybe called color (147,20,255), pink within mask. No issue.
+
+"rc=12临界点" data ≥900 begins 0.511; rc9 max 832.5, rc12 min 688.5 overlapping. "threshold crossing point" based medians? They call critical point but ranges overlap and only 51% cross threshold, while rc 15 87%. Could flag exaggerated threshold claim: rc12 is first tested radius whose median crosses 900, not robust critical point; max rc9 below 900, yes all rc9 <900, rc12 median 911.5 and 23/45 over. But not all events, "临界点" defensible descriptive. Also "过线率随桥径爬坡" proportions across rc: 0,0,0, .511,.870,1 monotonic yes.
+
+Potential inconsistent reported medians with values? Counts and median fractions: rc12 45 median can .5; okay. rc15 n54 median average potentially .5. Fine.
+
+Important: reference single flower r11 areas 263,263,257 median 263; r15 median 453 yes. In trial 6 backgrounds and 11 gaps etc.
+
+"full-factorial 2 arms × 11 levels × 6 levels=792" neglect repeats 6 in expression but says total correctly: 2*11*6*6. Phrase "共 792" okay.
+
+"bridge disk alone area rc=18 952; bloom_area_min=900" then standalone disc itself detected as bloom perhaps but full scene all detections attributed; bridge alone no truth; results merged criterion? Full merge includes centers both so okay. But end-to-end detections may bridge-only count as FP, they say detections attributed to flower pair and bridge, but no other truth. Fine.
+
+Maybe issue pixel color tuple inconsistent description "粉色 (147,20,255)" common OpenCV BGR? _petal_mask maybe RGB. Not enough.
+
+We need say no factual errors or issue. Mention threshold critical overstatement. In Chinese.1. “rc=12 是临界点”表述略强。数据支持的更精确结论是：rc=9 时所有全合并面积都低于 900；rc=12 时中位数首次超过 900，但仅 45 次全合并事件中的 23 次过线（51.1%），且面积范围为 688.5–1012.5。因此 rc=12 是这组离散档位中“中位数首次过线”的档位，不是稳定或普遍过线的临界点。

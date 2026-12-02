@@ -1,0 +1,3 @@
+You are an independent technical reviewer. This is part 4 of 6 of a Chinese technical article. Check ONLY for factual errors, internal numerical inconsistencies, logic jumps, exaggerated claims. List issues numbered, or say 'no factual errors in this part'.
+
+必合区（g≤−1）与归零区（g≥6）两臂一致，「每侧约 3 px 闭运算桥接量」的量级对小花苞同样成立。但过渡带里小花苞系统性更高：g=0 高出 0.417、g=1–2 高出 0.267。样本量要如实说：g=0 箱每臂只有 12 次试验，0.417 的差是 5 次试验之差；g=1–2 箱 30 次、差 8 次。方向在两个相邻箱一致、且与全合并事件总数（229 对 213）同向，我把它记为「过渡带外移约一档」的实测现象，但机制只给未证解释：花苞是随机转角椭圆，半轴在 0.55r 到 r 之间，r 越小，沿花对方

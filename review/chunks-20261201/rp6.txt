@@ -1,0 +1,23 @@
+You are an independent technical reviewer. This is part 6 of 6 of a Chinese technical article. Check ONLY for factual errors, internal numerical inconsistencies, logic jumps, exaggerated claims. List issues numbered, or say 'no factual errors in this part'.
+
+其三，**分类门槛的「压线户」不只是被测目标，也包括合并产物**。2026-11-08 的地板处方量的是单目标的面积分布下尾；本篇补的是合并产物的面积分布：它随桥径连续爬坡，门槛劈开的点（rc=12、过线率 51%）是分布与门槛相交的位置，不是任何一方的突变。验收若只抽查「有没有假开花」，在 rc=12 这一档会抽到一半一半的结果，看起来像随机抖动，其实是分布压线——要定位，得把合并面积的分布整段画出来，而不是数过线个数。
+
+成本方面与前篇相同：本篇不动检测器，结论是给复核分级与风险评估改记账口径，规则改动、无算力成本。
+
+## 5. 局限与未解问题
+
+- 只测了 r=11 与 r=15 两个点。中间尺寸（r=12、13、14）的临界桥径曲线没有扫：临界桥径随花苞半径的函数形态（线性还是阶梯）未测，这是本篇最直接的后续。
+- 过渡带外移的机制未隔离：给出的椭圆伸展解释是未证假说，需要固定转角扫伸展的专门实验才能裁定；且 g=0 箱每臂只有 12 次试验，0.417 的差置信区间宽，下一轮应加密过渡带样本。
+- 桥盘位置仍固定在连线中点，偏置与尺寸两维未交叉（2026-11-30 篇量的是 r=15 的偏置）；小花苞加偏置时，半合并的改判率（11-30 篇 r=15 花苞近侧为 14.5%）在 r=11 上会更高还是更低，未测。
+- 桥盘是实心圆、单色，形状维度未测，同前篇。
+- 全部证据仍是本模拟器：900、38、每侧约 3 px 都是本管线（核 7、本颜色区间）的数，换检测器必须重测；可迁移的是结构：过线由面积算术决定、结局被门槛劈成两型、合并易度与单事件伤害是两条独立的轴。
+
+## 6. 参考与出处
+
+1. 前作：Guangyi Zhao，《搭一座桥，丢两朵花》（2026-11-16）——对称桥接全合并曲线、r=15 的 P3 100% 与本篇选题出处；《桥盘偏了，全合并只看远的那一侧》（2026-11-30）——偏置桥的半合并改判率；《地板加四成，一朵花苞没伤》（2026-11-08）——单目标面积分布与门槛的处方账。
+2. 被测代码：Bloom-Counter 仓库 simulator/generate.py（_foliage_background、_draw_bud）、detector/color_segmentation.py（ColorSegmentationDetector，默认参数 min_area=120、bloom_area_min=900、morph_kernel=7）。
+3. 本轮实验数据（归档于本项目 data/，并随中文版同步至 tech-deep-dives 仓 data/）：2026-12-01-smallbud-bridge-prereg.md（预注册，含因子表、结局定义与 P1 到 P6）、2026-12-01-smallbud-bridge-bench.py、2026-12-01-smallbud-bridge-bench.json（792 次试验逐次结局与逐格汇总）、2026-12-01-smallbud-bridge-posthoc.py 与 2026-12-01-smallbud-bridge-posthoc.json（分箱、过线率、结局分布与预测裁定底稿）。
+
+---
+
+作者：Guangyi Zhao。本文的实验设计、代码与数据均为 clean-room 自有产出：场景生成器、检测器与分析脚本皆为本人项目与手写代码，实验只在本机运行，不涉及任何客户信息与第三方系统。
