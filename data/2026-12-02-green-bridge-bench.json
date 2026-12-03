@@ -1,0 +1,6902 @@
+{
+ "detector": "color-segmentation-v0.1",
+ "base_params": {
+  "min_area": 120,
+  "bloom_area_min": 900,
+  "morph_kernel": 7
+ },
+ "pairs": {
+  "bud": 15,
+  "bloom": 38
+ },
+ "Gs": [
+  0,
+  8,
+  16,
+  24,
+  32,
+  40,
+  48
+ ],
+ "rcs": [
+  18,
+  30,
+  42
+ ],
+ "bg_seeds": [
+  7001,
+  7002,
+  7003,
+  7004,
+  7005,
+  7006
+ ],
+ "green_bgr": [
+  45,
+  110,
+  55
+ ],
+ "prereg": "data/2026-12-02-green-bridge-prereg.md",
+ "alone": {
+  "bud": {
+   "areas": [
+    459.0,
+    453.0,
+    447.0,
+    464.0,
+    455.0,
+    452.0
+   ],
+   "area_median": 454.0
+  },
+  "bloom": {
+   "areas": [
+    3482.0,
+    3888.5,
+    3907.5,
+    3874.5,
+    3853.5,
+    3675.0
+   ],
+   "area_median": 3864.0
+  }
+ },
+ "green_alone": {
+  "18": {
+   "n_contours_ge120": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "30": {
+   "n_contours_ge120": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "42": {
+   "n_contours_ge120": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "trials": [
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 164.5,
+     "area_ratio": 0.362,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 130.5,
+     "area_ratio": 0.287,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 157.0,
+     "area_ratio": 0.346,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 161.0,
+     "area_ratio": 0.355,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 154.5,
+     "area_ratio": 0.34,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 179.5,
+     "area_ratio": 0.395,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 174.5,
+     "area_ratio": 0.384,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 165.5,
+     "area_ratio": 0.365,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 158.5,
+     "area_ratio": 0.349,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 145.5,
+     "area_ratio": 0.32,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 160.5,
+     "area_ratio": 0.354,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 164.5,
+     "area_ratio": 0.362,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 0,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 15.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 306.5,
+     "area_ratio": 0.675,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 256.5,
+     "area_ratio": 0.565,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 258.5,
+     "area_ratio": 0.569,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 258.5,
+     "area_ratio": 0.569,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 236.5,
+     "area_ratio": 0.521,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 293.5,
+     "area_ratio": 0.646,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 246.5,
+     "area_ratio": 0.543,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 235.5,
+     "area_ratio": 0.519,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 306.5,
+     "area_ratio": 0.675,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 243.0,
+     "area_ratio": 0.535,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 245.0,
+     "area_ratio": 0.54,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 258.5,
+     "area_ratio": 0.569,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 8,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 19.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 321.5,
+     "area_ratio": 0.708,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 362.0,
+     "area_ratio": 0.797,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 318.0,
+     "area_ratio": 0.7,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 338.5,
+     "area_ratio": 0.746,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 314.0,
+     "area_ratio": 0.692,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 308.5,
+     "area_ratio": 0.68,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 314.0,
+     "area_ratio": 0.692,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 365.0,
+     "area_ratio": 0.804,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 330.5,
+     "area_ratio": 0.728,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 320.5,
+     "area_ratio": 0.706,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 317.0,
+     "area_ratio": 0.698,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 331.5,
+     "area_ratio": 0.73,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 16,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 23.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 388.0,
+     "area_ratio": 0.855,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 384.0,
+     "area_ratio": 0.846,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 421.5,
+     "area_ratio": 0.928,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 450.0,
+     "area_ratio": 0.991,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 430.0,
+     "area_ratio": 0.947,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 411.0,
+     "area_ratio": 0.905,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 386.0,
+     "area_ratio": 0.85,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 394.5,
+     "area_ratio": 0.869,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 447.0,
+     "area_ratio": 0.985,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 446.0,
+     "area_ratio": 0.982,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 408.5,
+     "area_ratio": 0.9,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 433.0,
+     "area_ratio": 0.954,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 152.0,
+     "area_ratio": 0.335,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 137.5,
+     "area_ratio": 0.303,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "correct",
+     "max_area": 159.0,
+     "area_ratio": 0.35,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "one_lost",
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "correct",
+     "max_area": 158.5,
+     "area_ratio": 0.349,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "one_lost",
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "correct",
+     "max_area": 158.5,
+     "area_ratio": 0.349,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "one_lost",
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 135.0,
+     "area_ratio": 0.297,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 121.5,
+     "area_ratio": 0.268,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 155.0,
+     "area_ratio": 0.341,
+     "n_frag": 1
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "one_lost",
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 24,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 27.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 452.0,
+     "area_ratio": 0.996,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 438.5,
+     "area_ratio": 0.966,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 455.0,
+     "area_ratio": 1.002,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 434.5,
+     "area_ratio": 0.957,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 453.0,
+     "area_ratio": 0.998,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 428.5,
+     "area_ratio": 0.944,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 451.0,
+     "area_ratio": 0.993,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 450.0,
+     "area_ratio": 0.991,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 450.0,
+     "area_ratio": 0.991,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 453.0,
+     "area_ratio": 0.998,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 458.0,
+     "area_ratio": 1.009,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 432.5,
+     "area_ratio": 0.953,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 282.5,
+     "area_ratio": 0.622,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 281.0,
+     "area_ratio": 0.619,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 236.5,
+     "area_ratio": 0.521,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 283.5,
+     "area_ratio": 0.624,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 280.5,
+     "area_ratio": 0.618,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 246.0,
+     "area_ratio": 0.542,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 245.0,
+     "area_ratio": 0.54,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 274.5,
+     "area_ratio": 0.605,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 241.0,
+     "area_ratio": 0.531,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 240.5,
+     "area_ratio": 0.53,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 239.5,
+     "area_ratio": 0.528,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 259.5,
+     "area_ratio": 0.572,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 32,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 31.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 449.0,
+     "area_ratio": 0.989,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 458.0,
+     "area_ratio": 1.009,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 458.0,
+     "area_ratio": 1.009,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 463.0,
+     "area_ratio": 1.02,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 451.0,
+     "area_ratio": 0.993,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 460.0,
+     "area_ratio": 1.013,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 460.0,
+     "area_ratio": 1.013,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 462.0,
+     "area_ratio": 1.018,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 447.0,
+     "area_ratio": 0.985,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 452.0,
+     "area_ratio": 0.996,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 454.0,
+     "area_ratio": 1.0,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 458.0,
+     "area_ratio": 1.009,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 312.5,
+     "area_ratio": 0.688,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 375.5,
+     "area_ratio": 0.827,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 390.0,
+     "area_ratio": 0.859,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 354.0,
+     "area_ratio": 0.78,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 340.0,
+     "area_ratio": 0.749,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 354.0,
+     "area_ratio": 0.78,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 326.5,
+     "area_ratio": 0.719,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 346.5,
+     "area_ratio": 0.763,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 384.5,
+     "area_ratio": 0.847,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 383.0,
+     "area_ratio": 0.844,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 310.0,
+     "area_ratio": 0.683,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 316.5,
+     "area_ratio": 0.697,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 40,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 35.0,
+   "hosts": [
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_lost",
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 455.0,
+     "area_ratio": 1.002,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 453.0,
+     "area_ratio": 0.998,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 455.0,
+     "area_ratio": 1.002,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 464.0,
+     "area_ratio": 1.022,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 464.0,
+     "area_ratio": 1.022,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 453.0,
+     "area_ratio": 0.998,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 457.0,
+     "area_ratio": 1.007,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 447.0,
+     "area_ratio": 0.985,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 458.0,
+     "area_ratio": 1.009,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 451.0,
+     "area_ratio": 0.993,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 465.0,
+     "area_ratio": 1.024,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 459.0,
+     "area_ratio": 1.011,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 432.5,
+     "area_ratio": 0.953,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 398.0,
+     "area_ratio": 0.877,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 454.0,
+     "area_ratio": 1.0,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 458.0,
+     "area_ratio": 1.009,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 392.0,
+     "area_ratio": 0.863,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 399.5,
+     "area_ratio": 0.88,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 460.0,
+     "area_ratio": 1.013,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 417.5,
+     "area_ratio": 0.92,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 401.0,
+     "area_ratio": 0.883,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 375.5,
+     "area_ratio": 0.827,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 395.0,
+     "area_ratio": 0.87,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 434.0,
+     "area_ratio": 0.956,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 164.5,
+     "area_ratio": 0.362,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 149.0,
+     "area_ratio": 0.328,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 164.5,
+     "area_ratio": 0.362,
+     "n_frag": 1
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "one_lost",
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 146.5,
+     "area_ratio": 0.323,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 152.5,
+     "area_ratio": 0.336,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 138.5,
+     "area_ratio": 0.305,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 134.5,
+     "area_ratio": 0.296,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 135.5,
+     "area_ratio": 0.298,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 135.5,
+     "area_ratio": 0.298,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bud",
+   "r": 15,
+   "G": 48,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 39.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 168.0,
+     "area_ratio": 0.37,
+     "n_frag": 1
+    },
+    {
+     "outcome": "lost",
+     "max_area": null,
+     "area_ratio": null,
+     "n_frag": 0
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "one_lost",
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3141.0,
+     "area_ratio": 0.813,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3110.5,
+     "area_ratio": 0.805,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3401.0,
+     "area_ratio": 0.88,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3359.0,
+     "area_ratio": 0.869,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3558.0,
+     "area_ratio": 0.921,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3359.0,
+     "area_ratio": 0.869,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3166.0,
+     "area_ratio": 0.819,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3140.5,
+     "area_ratio": 0.813,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3118.5,
+     "area_ratio": 0.807,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3306.0,
+     "area_ratio": 0.856,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3103.0,
+     "area_ratio": 0.803,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3337.0,
+     "area_ratio": 0.864,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2827.5,
+     "area_ratio": 0.732,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2738.5,
+     "area_ratio": 0.709,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2884.5,
+     "area_ratio": 0.747,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2657.0,
+     "area_ratio": 0.688,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2883.5,
+     "area_ratio": 0.746,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2741.5,
+     "area_ratio": 0.709,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2769.5,
+     "area_ratio": 0.717,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2686.5,
+     "area_ratio": 0.695,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2624.0,
+     "area_ratio": 0.679,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2535.0,
+     "area_ratio": 0.656,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2698.0,
+     "area_ratio": 0.698,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2727.5,
+     "area_ratio": 0.706,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 1916.0,
+     "area_ratio": 0.496,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2017.0,
+     "area_ratio": 0.522,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2090.0,
+     "area_ratio": 0.541,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2006.5,
+     "area_ratio": 0.519,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 1915.5,
+     "area_ratio": 0.496,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 1748.0,
+     "area_ratio": 0.452,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 1588.0,
+     "area_ratio": 0.411,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 1982.0,
+     "area_ratio": 0.513,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 1680.5,
+     "area_ratio": 0.435,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 1621.5,
+     "area_ratio": 0.42,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 0,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 38.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2062.0,
+     "area_ratio": 0.534,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 1787.5,
+     "area_ratio": 0.463,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3664.5,
+     "area_ratio": 0.948,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3197.0,
+     "area_ratio": 0.827,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3283.5,
+     "area_ratio": 0.85,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3518.0,
+     "area_ratio": 0.91,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3524.5,
+     "area_ratio": 0.912,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3625.5,
+     "area_ratio": 0.938,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3694.0,
+     "area_ratio": 0.956,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3682.5,
+     "area_ratio": 0.953,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3479.0,
+     "area_ratio": 0.9,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3433.5,
+     "area_ratio": 0.889,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3388.5,
+     "area_ratio": 0.877,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3648.5,
+     "area_ratio": 0.944,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3034.5,
+     "area_ratio": 0.785,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2925.0,
+     "area_ratio": 0.757,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2913.0,
+     "area_ratio": 0.754,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2609.0,
+     "area_ratio": 0.675,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3025.0,
+     "area_ratio": 0.783,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3047.0,
+     "area_ratio": 0.789,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3022.5,
+     "area_ratio": 0.782,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3053.0,
+     "area_ratio": 0.79,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3146.0,
+     "area_ratio": 0.814,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2709.5,
+     "area_ratio": 0.701,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2986.0,
+     "area_ratio": 0.773,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2873.0,
+     "area_ratio": 0.744,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 1974.5,
+     "area_ratio": 0.511,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2204.0,
+     "area_ratio": 0.57,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2111.5,
+     "area_ratio": 0.546,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2245.5,
+     "area_ratio": 0.581,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2158.0,
+     "area_ratio": 0.558,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2235.5,
+     "area_ratio": 0.579,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 1943.5,
+     "area_ratio": 0.503,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 1947.0,
+     "area_ratio": 0.504,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2309.0,
+     "area_ratio": 0.598,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2281.5,
+     "area_ratio": 0.59,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 8,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 42.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2063.0,
+     "area_ratio": 0.534,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2260.5,
+     "area_ratio": 0.585,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3304.0,
+     "area_ratio": 0.855,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3659.0,
+     "area_ratio": 0.947,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3457.5,
+     "area_ratio": 0.895,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3688.5,
+     "area_ratio": 0.955,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3606.0,
+     "area_ratio": 0.933,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3371.5,
+     "area_ratio": 0.873,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3761.0,
+     "area_ratio": 0.973,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3766.5,
+     "area_ratio": 0.975,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3326.5,
+     "area_ratio": 0.861,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3744.5,
+     "area_ratio": 0.969,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3391.0,
+     "area_ratio": 0.878,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3727.0,
+     "area_ratio": 0.965,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2912.0,
+     "area_ratio": 0.754,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3028.5,
+     "area_ratio": 0.784,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3352.5,
+     "area_ratio": 0.868,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2776.0,
+     "area_ratio": 0.718,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3205.0,
+     "area_ratio": 0.829,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3215.0,
+     "area_ratio": 0.832,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2962.5,
+     "area_ratio": 0.767,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3353.0,
+     "area_ratio": 0.868,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3011.0,
+     "area_ratio": 0.779,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3075.0,
+     "area_ratio": 0.796,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2796.5,
+     "area_ratio": 0.724,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2898.5,
+     "area_ratio": 0.75,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2398.5,
+     "area_ratio": 0.621,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2456.0,
+     "area_ratio": 0.636,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2319.5,
+     "area_ratio": 0.6,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2470.5,
+     "area_ratio": 0.639,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2510.5,
+     "area_ratio": 0.65,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2444.5,
+     "area_ratio": 0.633,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2502.0,
+     "area_ratio": 0.648,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2526.5,
+     "area_ratio": 0.654,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2310.5,
+     "area_ratio": 0.598,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2145.5,
+     "area_ratio": 0.555,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 16,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 46.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2501.0,
+     "area_ratio": 0.647,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2348.0,
+     "area_ratio": 0.608,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3648.5,
+     "area_ratio": 0.944,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3334.5,
+     "area_ratio": 0.863,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3838.0,
+     "area_ratio": 0.993,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3569.0,
+     "area_ratio": 0.924,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3638.5,
+     "area_ratio": 0.942,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3360.5,
+     "area_ratio": 0.87,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3657.5,
+     "area_ratio": 0.947,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3349.5,
+     "area_ratio": 0.867,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3661.5,
+     "area_ratio": 0.948,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3370.0,
+     "area_ratio": 0.872,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3802.5,
+     "area_ratio": 0.984,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3688.0,
+     "area_ratio": 0.954,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3317.0,
+     "area_ratio": 0.858,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3107.0,
+     "area_ratio": 0.804,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3468.5,
+     "area_ratio": 0.898,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2996.0,
+     "area_ratio": 0.775,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3075.0,
+     "area_ratio": 0.796,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3415.0,
+     "area_ratio": 0.884,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3416.5,
+     "area_ratio": 0.884,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3071.0,
+     "area_ratio": 0.795,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3357.0,
+     "area_ratio": 0.869,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3458.0,
+     "area_ratio": 0.895,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3490.5,
+     "area_ratio": 0.903,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3293.0,
+     "area_ratio": 0.852,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2620.0,
+     "area_ratio": 0.678,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2698.5,
+     "area_ratio": 0.698,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2800.5,
+     "area_ratio": 0.725,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2632.0,
+     "area_ratio": 0.681,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2619.0,
+     "area_ratio": 0.678,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2592.5,
+     "area_ratio": 0.671,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2624.5,
+     "area_ratio": 0.679,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2332.0,
+     "area_ratio": 0.604,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2626.0,
+     "area_ratio": 0.68,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2661.0,
+     "area_ratio": 0.689,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 24,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 50.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2692.5,
+     "area_ratio": 0.697,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2619.5,
+     "area_ratio": 0.678,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3399.0,
+     "area_ratio": 0.88,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3417.5,
+     "area_ratio": 0.884,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3737.0,
+     "area_ratio": 0.967,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3685.5,
+     "area_ratio": 0.954,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3879.5,
+     "area_ratio": 1.004,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3729.0,
+     "area_ratio": 0.965,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3436.0,
+     "area_ratio": 0.889,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3895.0,
+     "area_ratio": 1.008,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3689.0,
+     "area_ratio": 0.955,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3405.0,
+     "area_ratio": 0.881,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3446.5,
+     "area_ratio": 0.892,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3821.5,
+     "area_ratio": 0.989,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3617.0,
+     "area_ratio": 0.936,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3175.0,
+     "area_ratio": 0.822,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3246.5,
+     "area_ratio": 0.84,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3301.5,
+     "area_ratio": 0.854,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3168.0,
+     "area_ratio": 0.82,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3164.0,
+     "area_ratio": 0.819,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3458.5,
+     "area_ratio": 0.895,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3198.5,
+     "area_ratio": 0.828,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3204.0,
+     "area_ratio": 0.829,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3488.5,
+     "area_ratio": 0.903,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3318.0,
+     "area_ratio": 0.859,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3353.5,
+     "area_ratio": 0.868,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2728.0,
+     "area_ratio": 0.706,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2837.5,
+     "area_ratio": 0.734,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2674.5,
+     "area_ratio": 0.692,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2951.5,
+     "area_ratio": 0.764,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2701.5,
+     "area_ratio": 0.699,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2892.5,
+     "area_ratio": 0.749,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2808.5,
+     "area_ratio": 0.727,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2797.0,
+     "area_ratio": 0.724,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2888.5,
+     "area_ratio": 0.748,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2772.0,
+     "area_ratio": 0.717,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 32,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 54.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2603.0,
+     "area_ratio": 0.674,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2586.5,
+     "area_ratio": 0.669,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3869.0,
+     "area_ratio": 1.001,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3837.0,
+     "area_ratio": 0.993,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3864.5,
+     "area_ratio": 1.0,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3472.5,
+     "area_ratio": 0.899,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3857.5,
+     "area_ratio": 0.998,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3901.0,
+     "area_ratio": 1.01,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3454.0,
+     "area_ratio": 0.894,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3671.5,
+     "area_ratio": 0.95,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3893.0,
+     "area_ratio": 1.008,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3882.5,
+     "area_ratio": 1.005,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3692.5,
+     "area_ratio": 0.956,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3929.0,
+     "area_ratio": 1.017,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3582.0,
+     "area_ratio": 0.927,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3730.5,
+     "area_ratio": 0.965,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3545.5,
+     "area_ratio": 0.918,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3358.5,
+     "area_ratio": 0.869,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3539.5,
+     "area_ratio": 0.916,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3730.5,
+     "area_ratio": 0.965,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3556.5,
+     "area_ratio": 0.92,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3614.0,
+     "area_ratio": 0.935,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3284.0,
+     "area_ratio": 0.85,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3295.0,
+     "area_ratio": 0.853,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3779.5,
+     "area_ratio": 0.978,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3517.0,
+     "area_ratio": 0.91,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3244.0,
+     "area_ratio": 0.84,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3063.5,
+     "area_ratio": 0.793,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2863.0,
+     "area_ratio": 0.741,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2718.0,
+     "area_ratio": 0.703,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3227.5,
+     "area_ratio": 0.835,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2900.5,
+     "area_ratio": 0.751,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3016.5,
+     "area_ratio": 0.781,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 2999.0,
+     "area_ratio": 0.776,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3144.5,
+     "area_ratio": 0.814,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3000.0,
+     "area_ratio": 0.776,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 40,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 58.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 2766.0,
+     "area_ratio": 0.716,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3174.5,
+     "area_ratio": 0.822,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 18,
+   "rep": 0,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3720.5,
+     "area_ratio": 0.963,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3701.0,
+     "area_ratio": 0.958,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 18,
+   "rep": 1,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3927.5,
+     "area_ratio": 1.016,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3738.0,
+     "area_ratio": 0.967,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 18,
+   "rep": 2,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3442.0,
+     "area_ratio": 0.891,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3722.5,
+     "area_ratio": 0.963,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 18,
+   "rep": 3,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3858.0,
+     "area_ratio": 0.998,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3863.0,
+     "area_ratio": 1.0,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 18,
+   "rep": 4,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3907.5,
+     "area_ratio": 1.011,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3461.0,
+     "area_ratio": 0.896,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 18,
+   "rep": 5,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3481.5,
+     "area_ratio": 0.901,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3413.0,
+     "area_ratio": 0.883,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 30,
+   "rep": 0,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3773.0,
+     "area_ratio": 0.976,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3679.5,
+     "area_ratio": 0.952,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 30,
+   "rep": 1,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3655.0,
+     "area_ratio": 0.946,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3427.5,
+     "area_ratio": 0.887,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 30,
+   "rep": 2,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3834.0,
+     "area_ratio": 0.992,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3643.5,
+     "area_ratio": 0.943,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 30,
+   "rep": 3,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3378.5,
+     "area_ratio": 0.874,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3830.5,
+     "area_ratio": 0.991,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 30,
+   "rep": 4,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3657.0,
+     "area_ratio": 0.946,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3331.0,
+     "area_ratio": 0.862,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 30,
+   "rep": 5,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3633.5,
+     "area_ratio": 0.94,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3473.0,
+     "area_ratio": 0.899,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 42,
+   "rep": 0,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3284.0,
+     "area_ratio": 0.85,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3026.0,
+     "area_ratio": 0.783,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 42,
+   "rep": 1,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3325.5,
+     "area_ratio": 0.861,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3454.0,
+     "area_ratio": 0.894,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 42,
+   "rep": 2,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3025.5,
+     "area_ratio": 0.783,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3215.5,
+     "area_ratio": 0.832,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 42,
+   "rep": 3,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3076.5,
+     "area_ratio": 0.796,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3198.0,
+     "area_ratio": 0.828,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 42,
+   "rep": 4,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3297.0,
+     "area_ratio": 0.853,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3201.5,
+     "area_ratio": 0.829,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pair": "bloom",
+   "r": 38,
+   "G": 48,
+   "rc": 42,
+   "rep": 5,
+   "dc_pair": 62.0,
+   "hosts": [
+    {
+     "outcome": "correct",
+     "max_area": 3403.0,
+     "area_ratio": 0.881,
+     "n_frag": 1
+    },
+    {
+     "outcome": "correct",
+     "max_area": 3051.5,
+     "area_ratio": 0.79,
+     "n_frag": 1
+    }
+   ],
+   "shared_contour": 0,
+   "pair_outcome": "both_correct",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  }
+ ]
+}
