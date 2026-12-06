@@ -1,0 +1,6996 @@
+{
+  "scales": [
+    1.0,
+    0.8,
+    0.65,
+    0.5,
+    0.4,
+    0.3,
+    0.22
+  ],
+  "kernels_scaled": {
+    "s=1.0": 7,
+    "s=0.8": 7,
+    "s=0.65": 5,
+    "s=0.5": 5,
+    "s=0.4": 3,
+    "s=0.3": 3,
+    "s=0.22": 3
+  },
+  "prereg": "data/2026-12-05-square-tail-factorial-prereg.md",
+  "cells": {
+    "s=1.0": {
+      "A_resamp_scaled": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 109.0,
+          "median": 109.0,
+          "max": 109.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 90.0,
+          "median": 90.0,
+          "max": 90.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          }
+        ]
+      },
+      "B_resamp_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 109.0,
+          "median": 109.0,
+          "max": 109.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 90.0,
+          "median": 90.0,
+          "max": 90.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          }
+        ]
+      },
+      "C_native_scaled": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 109.0,
+          "median": 109.0,
+          "max": 109.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 90.0,
+          "median": 90.0,
+          "max": 90.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          }
+        ]
+      },
+      "D_native_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 109.0,
+          "median": 109.0,
+          "max": 109.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0,
+            109.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 90.0,
+          "median": 90.0,
+          "max": 90.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 120,
+          "norms_sorted": [
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0,
+            90.0
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 109.0,
+            "norm": 109.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 109.0,
+            "norm": 109.0
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 90.0,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 90.0,
+            "norm": 90.0
+          }
+        ]
+      }
+    },
+    "s=0.8": {
+      "A_resamp_scaled": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 81.2,
+          "median": 107.8,
+          "max": 121.9,
+          "range": 40.6,
+          "iqr": 0.0,
+          "std": 8.64,
+          "above_120": 1,
+          "at_or_above_floor": 1,
+          "floor_m0": 77,
+          "norms_sorted": [
+            81.2,
+            93.8,
+            93.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            121.9
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 75.8,
+          "median": 85.9,
+          "max": 107.8,
+          "range": 32.0,
+          "iqr": 6.4,
+          "std": 8.94,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 77,
+          "norms_sorted": [
+            75.8,
+            79.7,
+            82.0,
+            82.0,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            90.6,
+            93.8,
+            100.0,
+            107.8,
+            107.8
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 78.0,
+            "norm": 121.875
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 60.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 60.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 52.0,
+            "norm": 81.25
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 52.5,
+            "norm": 82.031
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 48.5,
+            "norm": 75.781
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 60.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 64.0,
+            "norm": 100.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 52.5,
+            "norm": 82.031
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 51.0,
+            "norm": 79.687
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          }
+        ]
+      },
+      "B_resamp_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 81.2,
+          "median": 107.8,
+          "max": 121.9,
+          "range": 40.6,
+          "iqr": 0.0,
+          "std": 8.64,
+          "above_120": 1,
+          "at_or_above_floor": 1,
+          "floor_m0": 77,
+          "norms_sorted": [
+            81.2,
+            93.8,
+            93.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            121.9
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 75.8,
+          "median": 85.9,
+          "max": 107.8,
+          "range": 32.0,
+          "iqr": 6.4,
+          "std": 8.94,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 77,
+          "norms_sorted": [
+            75.8,
+            79.7,
+            82.0,
+            82.0,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            85.9,
+            90.6,
+            93.8,
+            100.0,
+            107.8,
+            107.8
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 78.0,
+            "norm": 121.875
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 60.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 60.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 52.0,
+            "norm": 81.25
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 52.5,
+            "norm": 82.031
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 48.5,
+            "norm": 75.781
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 60.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 64.0,
+            "norm": 100.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 52.5,
+            "norm": 82.031
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 51.0,
+            "norm": 79.687
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 55.0,
+            "norm": 85.937
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 55.0,
+            "norm": 85.937
+          }
+        ]
+      },
+      "C_native_scaled": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 107.8,
+          "median": 107.8,
+          "max": 107.8,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 77,
+          "norms_sorted": [
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 90.6,
+          "median": 90.6,
+          "max": 90.6,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 77,
+          "norms_sorted": [
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          }
+        ]
+      },
+      "D_native_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 107.8,
+          "median": 107.8,
+          "max": 107.8,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 77,
+          "norms_sorted": [
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8,
+            107.8
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 90.6,
+          "median": 90.6,
+          "max": 90.6,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 77,
+          "norms_sorted": [
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6,
+            90.6
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 69.0,
+            "norm": 107.812
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 69.0,
+            "norm": 107.812
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 58.0,
+            "norm": 90.625
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 58.0,
+            "norm": 90.625
+          }
+        ]
+      }
+    },
+    "s=0.65": {
+      "A_resamp_scaled": {
+        "kernel": 5,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 85.2,
+          "median": 101.8,
+          "max": 118.3,
+          "range": 33.1,
+          "iqr": 16.6,
+          "std": 11.53,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            85.2,
+            85.2,
+            85.2,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            118.3,
+            118.3,
+            118.3,
+            118.3,
+            118.3
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 74.6,
+          "median": 78.1,
+          "max": 94.7,
+          "range": 20.1,
+          "iqr": 7.4,
+          "std": 6.21,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            74.6,
+            74.6,
+            78.1,
+            78.1,
+            78.1,
+            78.1,
+            78.1,
+            78.1,
+            78.1,
+            78.1,
+            84.0,
+            85.2,
+            86.4,
+            87.6,
+            94.7,
+            94.7
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 50.0,
+            "norm": 118.343
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 50.0,
+            "norm": 118.343
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 50.0,
+            "norm": 118.343
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 50.0,
+            "norm": 118.343
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 50.0,
+            "norm": 118.343
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 36.5,
+            "norm": 86.391
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 33.0,
+            "norm": 78.107
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 40.0,
+            "norm": 94.675
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 33.0,
+            "norm": 78.107
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 31.5,
+            "norm": 74.556
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 33.0,
+            "norm": 78.107
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 33.0,
+            "norm": 78.107
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 33.0,
+            "norm": 78.107
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 33.0,
+            "norm": 78.107
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 40.0,
+            "norm": 94.675
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 35.5,
+            "norm": 84.024
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 31.5,
+            "norm": 74.556
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 33.0,
+            "norm": 78.107
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 33.0,
+            "norm": 78.107
+          }
+        ]
+      },
+      "B_resamp_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 71.0,
+          "median": 87.6,
+          "max": 104.1,
+          "range": 33.1,
+          "iqr": 16.6,
+          "std": 11.53,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            71.0,
+            71.0,
+            71.0,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            104.1,
+            104.1,
+            104.1,
+            104.1,
+            104.1
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 71.0,
+          "median": 71.0,
+          "max": 87.6,
+          "range": 16.6,
+          "iqr": 2.7,
+          "std": 6.66,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            71.0,
+            81.7,
+            87.6,
+            87.6,
+            87.6
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 44.0,
+            "norm": 104.142
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 44.0,
+            "norm": 104.142
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 44.0,
+            "norm": 104.142
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 44.0,
+            "norm": 104.142
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 44.0,
+            "norm": 104.142
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 34.5,
+            "norm": 81.657
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 71.006
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 71.006
+          }
+        ]
+      },
+      "C_native_scaled": {
+        "kernel": 5,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 101.8,
+          "median": 101.8,
+          "max": 101.8,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8,
+            101.8
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 85.2,
+          "median": 85.2,
+          "max": 85.2,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 43.0,
+            "norm": 101.775
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 43.0,
+            "norm": 101.775
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          }
+        ]
+      },
+      "D_native_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 87.6,
+          "median": 87.6,
+          "max": 87.6,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6,
+            87.6
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 85.2,
+          "median": 85.2,
+          "max": 85.2,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 51,
+          "norms_sorted": [
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2,
+            85.2
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 37.0,
+            "norm": 87.574
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 37.0,
+            "norm": 87.574
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 36.0,
+            "norm": 85.207
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 36.0,
+            "norm": 85.207
+          }
+        ]
+      }
+    },
+    "s=0.5": {
+      "A_resamp_scaled": {
+        "kernel": 5,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 56.0,
+          "median": 86.0,
+          "max": 120.0,
+          "range": 64.0,
+          "iqr": 44.0,
+          "std": 21.0,
+          "above_120": 5,
+          "at_or_above_floor": 5,
+          "floor_m0": 30,
+          "norms_sorted": [
+            56.0,
+            76.0,
+            76.0,
+            76.0,
+            76.0,
+            76.0,
+            76.0,
+            76.0,
+            96.0,
+            96.0,
+            96.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 56.0,
+          "median": 70.0,
+          "max": 90.0,
+          "range": 34.0,
+          "iqr": 14.0,
+          "std": 11.5,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 30,
+          "norms_sorted": [
+            56.0,
+            56.0,
+            56.0,
+            56.0,
+            56.0,
+            56.0,
+            70.0,
+            70.0,
+            70.0,
+            70.0,
+            70.0,
+            70.0,
+            70.0,
+            84.0,
+            90.0,
+            90.0
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 19.0,
+            "norm": 76.0
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 56.0
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 19.0,
+            "norm": 76.0
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 19.0,
+            "norm": 76.0
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 19.0,
+            "norm": 76.0
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 19.0,
+            "norm": 76.0
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 19.0,
+            "norm": 76.0
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 19.0,
+            "norm": 76.0
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 17.5,
+            "norm": 70.0
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 56.0
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 22.5,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 56.0
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 56.0
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 56.0
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 17.5,
+            "norm": 70.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 17.5,
+            "norm": 70.0
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 17.5,
+            "norm": 70.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 56.0
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 22.5,
+            "norm": 90.0
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 21.0,
+            "norm": 84.0
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 17.5,
+            "norm": 70.0
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 56.0
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 17.5,
+            "norm": 70.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 17.5,
+            "norm": 70.0
+          }
+        ]
+      },
+      "B_resamp_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 5,
+          "missing": 11,
+          "min": 96.0,
+          "median": 96.0,
+          "max": 96.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 30,
+          "norms_sorted": [
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      },
+      "C_native_scaled": {
+        "kernel": 5,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 120.0,
+          "median": 120.0,
+          "max": 120.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 16,
+          "at_or_above_floor": 16,
+          "floor_m0": 30,
+          "norms_sorted": [
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 72.0,
+          "median": 72.0,
+          "max": 72.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 30,
+          "norms_sorted": [
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0,
+            72.0
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 30.0,
+            "norm": 120.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 30.0,
+            "norm": 120.0
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 18.0,
+            "norm": 72.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 18.0,
+            "norm": 72.0
+          }
+        ]
+      },
+      "D_native_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 96.0,
+          "median": 96.0,
+          "max": 96.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 30,
+          "norms_sorted": [
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0,
+            96.0
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 24.0,
+            "norm": 96.0
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 24.0,
+            "norm": 96.0
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      }
+    },
+    "s=0.4": {
+      "A_resamp_scaled": {
+        "kernel": 3,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 62.5,
+          "median": 87.5,
+          "max": 118.8,
+          "range": 56.2,
+          "iqr": 25.0,
+          "std": 16.72,
+          "above_120": 0,
+          "at_or_above_floor": 1,
+          "floor_m0": 19,
+          "norms_sorted": [
+            62.5,
+            62.5,
+            78.1,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            93.8,
+            112.5,
+            112.5,
+            112.5,
+            112.5,
+            118.8
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 43.8,
+          "median": 68.8,
+          "max": 106.2,
+          "range": 62.5,
+          "iqr": 15.6,
+          "std": 15.66,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 19,
+          "norms_sorted": [
+            43.8,
+            59.4,
+            62.5,
+            62.5,
+            62.5,
+            68.8,
+            68.8,
+            68.8,
+            68.8,
+            71.9,
+            75.0,
+            75.0,
+            87.5,
+            93.8,
+            100.0,
+            106.2
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 18.0,
+            "norm": 112.5
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 18.0,
+            "norm": 112.5
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 10.0,
+            "norm": 62.5
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 18.0,
+            "norm": 112.5
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 19.0,
+            "norm": 118.75
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 15.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 18.0,
+            "norm": 112.5
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 10.0,
+            "norm": 62.5
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 12.5,
+            "norm": 78.125
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 11.5,
+            "norm": 71.875
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 43.75
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 17.0,
+            "norm": 106.25
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 10.0,
+            "norm": 62.5
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 11.0,
+            "norm": 68.75
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 11.0,
+            "norm": 68.75
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 12.0,
+            "norm": 75.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 11.0,
+            "norm": 68.75
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 12.0,
+            "norm": 75.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 10.0,
+            "norm": 62.5
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 15.0,
+            "norm": 93.75
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 10.0,
+            "norm": 62.5
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 11.0,
+            "norm": 68.75
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 9.5,
+            "norm": 59.375
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 16.0,
+            "norm": 100.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 87.5
+          }
+        ]
+      },
+      "B_resamp_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      },
+      "C_native_scaled": {
+        "kernel": 3,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 87.5,
+          "median": 87.5,
+          "max": 87.5,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 19,
+          "norms_sorted": [
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5,
+            87.5
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 50.0,
+          "median": 50.0,
+          "max": 50.0,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 19,
+          "norms_sorted": [
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 14.0,
+            "norm": 87.5
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 14.0,
+            "norm": 87.5
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 50.0
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 50.0
+          }
+        ]
+      },
+      "D_native_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      }
+    },
+    "s=0.3": {
+      "A_resamp_scaled": {
+        "kernel": 3,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 22.2,
+          "median": 77.8,
+          "max": 111.1,
+          "range": 88.9,
+          "iqr": 8.3,
+          "std": 22.64,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 11,
+          "norms_sorted": [
+            22.2,
+            22.2,
+            44.4,
+            44.4,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            111.1
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 44.4,
+          "median": 61.1,
+          "max": 77.8,
+          "range": 33.3,
+          "iqr": 20.8,
+          "std": 13.46,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 11,
+          "norms_sorted": [
+            44.4,
+            44.4,
+            44.4,
+            44.4,
+            44.4,
+            44.4,
+            44.4,
+            61.1,
+            61.1,
+            61.1,
+            61.1,
+            61.1,
+            77.8,
+            77.8,
+            77.8,
+            77.8
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 10.0,
+            "norm": 111.111
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 22.222
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 22.222
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 5.5,
+            "norm": 61.111
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 5.5,
+            "norm": 61.111
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 5.5,
+            "norm": 61.111
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 5.5,
+            "norm": 61.111
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 5.5,
+            "norm": 61.111
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 4.0,
+            "norm": 44.444
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 4.0,
+            "norm": 44.444
+          }
+        ]
+      },
+      "B_resamp_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      },
+      "C_native_scaled": {
+        "kernel": 3,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 77.8,
+          "median": 77.8,
+          "max": 77.8,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 11,
+          "norms_sorted": [
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8,
+            77.8
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 88.9,
+          "median": 88.9,
+          "max": 88.9,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 11,
+          "norms_sorted": [
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9,
+            88.9
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 7.0,
+            "norm": 77.778
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 7.0,
+            "norm": 77.778
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 8.0,
+            "norm": 88.889
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 8.0,
+            "norm": 88.889
+          }
+        ]
+      },
+      "D_native_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      }
+    },
+    "s=0.22": {
+      "A_resamp_scaled": {
+        "kernel": 3,
+        "square": {
+          "n": 16,
+          "found": 11,
+          "missing": 5,
+          "min": 41.3,
+          "median": 41.3,
+          "max": 82.6,
+          "range": 41.3,
+          "iqr": 0.0,
+          "std": 11.88,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 6,
+          "norms_sorted": [
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            82.6
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 5,
+          "missing": 11,
+          "min": 41.3,
+          "median": 41.3,
+          "max": 82.6,
+          "range": 41.3,
+          "iqr": 0.0,
+          "std": 16.53,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 6,
+          "norms_sorted": [
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            82.6
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 4.0,
+            "norm": 82.645
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 4.0,
+            "norm": 82.645
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      },
+      "B_resamp_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      },
+      "C_native_scaled": {
+        "kernel": 3,
+        "square": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 41.3,
+          "median": 41.3,
+          "max": 41.3,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 6,
+          "norms_sorted": [
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3
+          ]
+        },
+        "circle": {
+          "n": 16,
+          "found": 16,
+          "missing": 0,
+          "min": 41.3,
+          "median": 41.3,
+          "max": 41.3,
+          "range": 0.0,
+          "iqr": 0.0,
+          "std": 0.0,
+          "above_120": 0,
+          "at_or_above_floor": 0,
+          "floor_m0": 6,
+          "norms_sorted": [
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3,
+            41.3
+          ]
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": 2.0,
+            "norm": 41.322
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": 2.0,
+            "norm": 41.322
+          }
+        ]
+      },
+      "D_native_fixed7": {
+        "kernel": 7,
+        "square": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "circle": {
+          "n": 16,
+          "found": 0,
+          "missing": 16
+        },
+        "square_rows": [
+          {
+            "seed_item": "601,329",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "800,364",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1108,314",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "806,274",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "285,903",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "562,840",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "741,756",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "572,379",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1169,473",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "233,77",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "516,609",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "648,887",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,54",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "532,788",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1068,740",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "207,781",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          }
+        ],
+        "circle_rows": [
+          {
+            "seed_item": "124,417",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "357,842",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "772,612",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "637,46",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1126,489",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "80,806",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "372,464",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "659,403",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "399,81",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "363,837",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "835,570",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "1197,816",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "995,768",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "185,419",
+            "colour": "white",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "957,847",
+            "colour": "yellow",
+            "raw": null,
+            "norm": null
+          },
+          {
+            "seed_item": "356,481",
+            "colour": "pink",
+            "raw": null,
+            "norm": null
+          }
+        ]
+      }
+    }
+  }
+}
