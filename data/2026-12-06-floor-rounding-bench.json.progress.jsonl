@@ -1,0 +1,26 @@
+{"stage": "planted", "report": {"101": 64, "202": 64, "303": 64, "404": 64}}
+{"stage": "census", "s": 0.3, "lo": 10, "hi": 11, "cluttered_at_lo": 9, "cluttered_total": 384, "cluttered_at_lo_with_bud": 0, "clean_bud_at_lo": 0, "clean_bud_total_found": 76}
+{"stage": "cell", "s": 0.3, "mode": "round", "floor": 11, "clean_bud_recall": 1.0, "clean_recall": 1.0, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.7581, "clut_f1": 0.8624}
+{"stage": "cell", "s": 0.3, "mode": "floor", "floor": 10, "clean_bud_recall": 1.0, "clean_recall": 1.0, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.7343, "clut_f1": 0.8468}
+{"stage": "cell", "s": 0.3, "mode": "ceil", "floor": 11, "clean_bud_recall": 1.0, "clean_recall": 1.0, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.7581, "clut_f1": 0.8624}
+{"stage": "census", "s": 0.22, "lo": 5, "hi": 6, "cluttered_at_lo": 0, "cluttered_total": 327, "cluttered_at_lo_with_bud": 0, "clean_bud_at_lo": 0, "clean_bud_total_found": 76}
+{"stage": "cell", "s": 0.22, "mode": "round", "floor": 6, "clean_bud_recall": 0.9079, "clean_recall": 0.9571, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.7556, "clut_f1": 0.8445}
+{"stage": "cell", "s": 0.22, "mode": "floor", "floor": 5, "clean_bud_recall": 0.9737, "clean_recall": 0.981, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.7574, "clut_f1": 0.8548}
+{"stage": "cell", "s": 0.22, "mode": "ceil", "floor": 6, "clean_bud_recall": 0.9079, "clean_recall": 0.9571, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.7556, "clut_f1": 0.8445}
+{"stage": "census", "s": 0.18, "lo": 3, "hi": 4, "cluttered_at_lo": 0, "cluttered_total": 285, "cluttered_at_lo_with_bud": 0, "clean_bud_at_lo": 0, "clean_bud_total_found": 63}
+{"stage": "cell", "s": 0.18, "mode": "round", "floor": 4, "clean_bud_recall": 0.7632, "clean_recall": 0.9048, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.754, "clut_f1": 0.8225}
+{"stage": "cell", "s": 0.18, "mode": "floor", "floor": 3, "clean_bud_recall": 0.7632, "clean_recall": 0.9048, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.754, "clut_f1": 0.8225}
+{"stage": "cell", "s": 0.18, "mode": "ceil", "floor": 4, "clean_bud_recall": 0.7632, "clean_recall": 0.9048, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_prec": 0.754, "clut_f1": 0.8225}
+{"stage": "census", "s": 0.15, "lo": 2, "hi": 3, "cluttered_at_lo": 45, "cluttered_total": 242, "cluttered_at_lo_with_bud": 17, "clean_bud_at_lo": 17, "clean_bud_total_found": 38}
+{"stage": "cell", "s": 0.15, "mode": "round", "floor": 3, "clean_bud_recall": 0.2763, "clean_recall": 0.7286, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_prec": 0.7766, "clut_f1": 0.7518}
+{"stage": "cell", "s": 0.15, "mode": "floor", "floor": 2, "clean_bud_recall": 0.5658, "clean_recall": 0.8333, "true_sub_leak": {"passed": 5, "total": 112, "rate": 0.0446}, "clut_prec": 0.7231, "clut_f1": 0.7743}
+{"stage": "cell", "s": 0.15, "mode": "ceil", "floor": 3, "clean_bud_recall": 0.2763, "clean_recall": 0.7286, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_prec": 0.7766, "clut_f1": 0.7518}
+{"stage": "census", "s": 0.12, "lo": 1, "hi": 2, "cluttered_at_lo": 0, "cluttered_total": 186, "cluttered_at_lo_with_bud": 0, "clean_bud_at_lo": 0, "clean_bud_total_found": 7}
+{"stage": "cell", "s": 0.12, "mode": "round", "floor": 2, "clean_bud_recall": 0.1184, "clean_recall": 0.6476, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_prec": 0.7312, "clut_f1": 0.6869}
+{"stage": "cell", "s": 0.12, "mode": "floor", "floor": 1, "clean_bud_recall": 0.1184, "clean_recall": 0.6476, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_prec": 0.7312, "clut_f1": 0.6869}
+{"stage": "cell", "s": 0.12, "mode": "ceil", "floor": 2, "clean_bud_recall": 0.1184, "clean_recall": 0.6476, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_prec": 0.7312, "clut_f1": 0.6869}
+{"stage": "census", "s": 0.1, "lo": 1, "hi": 2, "cluttered_at_lo": 0, "cluttered_total": 155, "cluttered_at_lo_with_bud": 0, "clean_bud_at_lo": 0, "clean_bud_total_found": 1}
+{"stage": "cell", "s": 0.1, "mode": "round", "floor": 1, "clean_bud_recall": 0.0132, "clean_recall": 0.5952, "true_sub_leak": {"passed": 2, "total": 112, "rate": 0.0179}, "clut_prec": 0.8065, "clut_f1": 0.6849}
+{"stage": "cell", "s": 0.1, "mode": "floor", "floor": 1, "clean_bud_recall": 0.0132, "clean_recall": 0.5952, "true_sub_leak": {"passed": 2, "total": 112, "rate": 0.0179}, "clut_prec": 0.8065, "clut_f1": 0.6849}
+{"stage": "cell", "s": 0.1, "mode": "ceil", "floor": 2, "clean_bud_recall": 0.0132, "clean_recall": 0.5952, "true_sub_leak": {"passed": 2, "total": 112, "rate": 0.0179}, "clut_prec": 0.8065, "clut_f1": 0.6849}
+{"stage": "DONE", "out": "2026-12-06-floor-rounding-bench.json"}
