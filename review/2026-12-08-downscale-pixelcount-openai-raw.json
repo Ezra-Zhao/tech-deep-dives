@@ -1,0 +1,1 @@
+{"ok": true, "text": "无事实硬伤。", "usage": {"prompt_tokens": 5130, "completion_tokens": 5, "total_tokens": 5135, "prompt_tokens_details": {"cached_tokens": 0, "audio_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 0, "audio_tokens": 0, "accepted_prediction_tokens": 0, "rejected_prediction_tokens": 0}}}
