@@ -1,0 +1,443 @@
+{
+ "flip_epoch": 1796869022.2263434,
+ "arms": {
+  "A": {
+   "period": 2,
+   "timestamped": false,
+   "attempts_flaky_window": 83,
+   "successes_flaky_window": 42,
+   "success_gaps_s": [
+    5.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "polls_flaky_tail": 81,
+   "present_empty_polls": 6,
+   "present_one_polls": 75,
+   "up_zero_polls": 7,
+   "up_one_polls": 74,
+   "episodes": {
+    "NalExporterSeriesAbsent": [],
+    "NalExporterUpZero": []
+   }
+  },
+  "B": {
+   "period": 6,
+   "timestamped": false,
+   "attempts_flaky_window": 84,
+   "successes_flaky_window": 16,
+   "success_gaps_s": [
+    5.0,
+    20.0,
+    30.1,
+    29.9,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0
+   ],
+   "polls_flaky_tail": 81,
+   "present_empty_polls": 56,
+   "present_one_polls": 25,
+   "up_zero_polls": 56,
+   "up_one_polls": 25,
+   "episodes": {
+    "NalExporterSeriesAbsent": [
+     {
+      "start_epoch": 1796869058.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869069.3165798,
+      "duration_s": 11.0,
+      "start_rel_flip": 36.1
+     },
+     {
+      "start_epoch": 1796869090.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869104.965473,
+      "duration_s": 14.6,
+      "start_rel_flip": 68.1
+     },
+     {
+      "start_epoch": 1796869122.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869135.2341673,
+      "duration_s": 12.9,
+      "start_rel_flip": 100.1
+     },
+     {
+      "start_epoch": 1796869154.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869165.9079955,
+      "duration_s": 11.6,
+      "start_rel_flip": 132.1
+     },
+     {
+      "start_epoch": 1796869186.3510604,
+      "fired": true,
+      "first_firing_poll_rel": 280.5,
+      "last_seen_epoch": 1796869282.2505229,
+      "first_firing_epoch": 1796869251.9659336,
+      "duration_s": 95.9,
+      "start_rel_flip": 164.1
+     },
+     {
+      "start_epoch": 1796869298.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869312.4253094,
+      "duration_s": 14.1,
+      "start_rel_flip": 276.1
+     },
+     {
+      "start_epoch": 1796869330.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869342.6181402,
+      "duration_s": 12.3,
+      "start_rel_flip": 308.1
+     },
+     {
+      "start_epoch": 1796869362.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869378.0087862,
+      "duration_s": 15.7,
+      "start_rel_flip": 340.1
+     },
+     {
+      "start_epoch": 1796869394.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869408.2658727,
+      "duration_s": 13.9,
+      "start_rel_flip": 372.1
+     },
+     {
+      "start_epoch": 1796869426.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869428.3576424,
+      "duration_s": 2.0,
+      "start_rel_flip": 404.1,
+      "open_at_end": true
+     }
+    ],
+    "NalExporterUpZero": [
+     {
+      "start_epoch": 1796869058.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869069.3165798,
+      "duration_s": 11.0,
+      "start_rel_flip": 36.1
+     },
+     {
+      "start_epoch": 1796869090.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869104.965473,
+      "duration_s": 14.6,
+      "start_rel_flip": 68.1
+     },
+     {
+      "start_epoch": 1796869122.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869135.2341673,
+      "duration_s": 12.9,
+      "start_rel_flip": 100.1
+     },
+     {
+      "start_epoch": 1796869154.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869165.9079955,
+      "duration_s": 11.6,
+      "start_rel_flip": 132.1
+     },
+     {
+      "start_epoch": 1796869186.3510604,
+      "fired": true,
+      "first_firing_poll_rel": 280.5,
+      "last_seen_epoch": 1796869282.2505229,
+      "first_firing_epoch": 1796869251.9659336,
+      "duration_s": 95.9,
+      "start_rel_flip": 164.1
+     },
+     {
+      "start_epoch": 1796869298.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869312.4253094,
+      "duration_s": 14.1,
+      "start_rel_flip": 276.1
+     },
+     {
+      "start_epoch": 1796869330.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869342.6181402,
+      "duration_s": 12.3,
+      "start_rel_flip": 308.1
+     },
+     {
+      "start_epoch": 1796869362.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869378.0087862,
+      "duration_s": 15.7,
+      "start_rel_flip": 340.1
+     },
+     {
+      "start_epoch": 1796869394.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869408.2658727,
+      "duration_s": 13.9,
+      "start_rel_flip": 372.1
+     },
+     {
+      "start_epoch": 1796869426.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869428.3576424,
+      "duration_s": 2.0,
+      "start_rel_flip": 404.1,
+      "open_at_end": true
+     }
+    ]
+   }
+  },
+  "C": {
+   "period": 24,
+   "timestamped": false,
+   "attempts_flaky_window": 83,
+   "successes_flaky_window": 4,
+   "success_gaps_s": [
+    80.0,
+    120.0,
+    120.0
+   ],
+   "polls_flaky_tail": 81,
+   "present_empty_polls": 73,
+   "present_one_polls": 8,
+   "up_zero_polls": 73,
+   "up_one_polls": 8,
+   "episodes": {
+    "NalExporterSeriesAbsent": [
+     {
+      "start_epoch": 1796869042.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869104.965473,
+      "duration_s": 62.6,
+      "start_rel_flip": 20.1
+     },
+     {
+      "start_epoch": 1796869122.3510604,
+      "fired": true,
+      "first_firing_poll_rel": 219.7,
+      "last_seen_epoch": 1796869342.6181402,
+      "first_firing_epoch": 1796869191.1466186,
+      "duration_s": 220.3,
+      "start_rel_flip": 100.1
+     },
+     {
+      "start_epoch": 1796869362.3510604,
+      "fired": true,
+      "first_firing_poll_rel": 456.9,
+      "last_seen_epoch": 1796869428.3576424,
+      "first_firing_epoch": 1796869428.3576424,
+      "duration_s": 66.0,
+      "start_rel_flip": 340.1,
+      "open_at_end": true
+     }
+    ],
+    "NalExporterUpZero": [
+     {
+      "start_epoch": 1796869042.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869104.965473,
+      "duration_s": 62.6,
+      "start_rel_flip": 20.1
+     },
+     {
+      "start_epoch": 1796869122.3510604,
+      "fired": true,
+      "first_firing_poll_rel": 219.7,
+      "last_seen_epoch": 1796869342.6181402,
+      "first_firing_epoch": 1796869191.1466186,
+      "duration_s": 220.3,
+      "start_rel_flip": 100.1
+     },
+     {
+      "start_epoch": 1796869362.3510604,
+      "fired": true,
+      "first_firing_poll_rel": 456.9,
+      "last_seen_epoch": 1796869428.3576424,
+      "first_firing_epoch": 1796869428.3576424,
+      "duration_s": 66.0,
+      "start_rel_flip": 340.1,
+      "open_at_end": true
+     }
+    ]
+   }
+  },
+  "D": {
+   "period": 6,
+   "timestamped": true,
+   "attempts_flaky_window": 84,
+   "successes_flaky_window": 15,
+   "success_gaps_s": [
+    25.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0
+   ],
+   "polls_flaky_tail": 81,
+   "present_empty_polls": 0,
+   "present_one_polls": 81,
+   "up_zero_polls": 58,
+   "up_one_polls": 23,
+   "episodes": {
+    "NalExporterSeriesAbsent": [],
+    "NalExporterUpZero": [
+     {
+      "start_epoch": 1796869042.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869069.3165798,
+      "duration_s": 27.0,
+      "start_rel_flip": 20.1
+     },
+     {
+      "start_epoch": 1796869090.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869104.965473,
+      "duration_s": 14.6,
+      "start_rel_flip": 68.1
+     },
+     {
+      "start_epoch": 1796869122.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869135.2341673,
+      "duration_s": 12.9,
+      "start_rel_flip": 100.1
+     },
+     {
+      "start_epoch": 1796869154.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869165.9079955,
+      "duration_s": 11.6,
+      "start_rel_flip": 132.1
+     },
+     {
+      "start_epoch": 1796869186.3510604,
+      "fired": true,
+      "first_firing_poll_rel": 280.5,
+      "last_seen_epoch": 1796869312.4253094,
+      "first_firing_epoch": 1796869251.9659336,
+      "duration_s": 126.1,
+      "start_rel_flip": 164.1
+     },
+     {
+      "start_epoch": 1796869330.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869342.6181402,
+      "duration_s": 12.3,
+      "start_rel_flip": 308.1
+     },
+     {
+      "start_epoch": 1796869362.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869378.0087862,
+      "duration_s": 15.7,
+      "start_rel_flip": 340.1
+     },
+     {
+      "start_epoch": 1796869394.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869408.2658727,
+      "duration_s": 13.9,
+      "start_rel_flip": 372.1
+     },
+     {
+      "start_epoch": 1796869426.3510604,
+      "fired": false,
+      "first_firing_poll_rel": null,
+      "last_seen_epoch": 1796869428.3576424,
+      "duration_s": 2.0,
+      "start_rel_flip": 404.1,
+      "open_at_end": true
+     }
+    ]
+   }
+  }
+ }
+}
