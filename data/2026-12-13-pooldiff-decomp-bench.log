@@ -1,0 +1,11 @@
+[X1] 21111 done
+[X1] 21212 done
+[X1] 21313 done
+[X1] 21414 done
+[X1] pooled_ref={'m7': {'ref': 3710.0, 'n': 209}, 'm3': {'ref': 3612.0, 'n': 209}, 'raw': {'ref': 3736.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 38.0, 'mean_r': 38.744, 'median_r2': 1444.0, 'mean_r2': 1534.28}
+[X2] 22111 done
+[X2] 22212 done
+[X2] 22313 done
+[X2] 22414 done
+[X2] pooled_ref={'m7': {'ref': 4170.0, 'n': 211}, 'm3': {'ref': 4100.0, 'n': 211}, 'raw': {'ref': 4192.0, 'n': 211}} truth={'n_blooms': 135, 'median_r': 40.0, 'mean_r': 39.444, 'median_r2': 1600.0, 'mean_r2': 1589.06}
+DONE /home/hatch/workspace/your_files/顶刊技术文章/data/2026-12-13-pooldiff-decomp-bench.json 1.0

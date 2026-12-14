@@ -1,0 +1,34 @@
+{"stage": "partA", "shape": "circle6"}
+{"stage": "partA", "shape": "square11"}
+{"stage": "partA", "shape": "triangle17"}
+{"stage": "partA", "shape": "pentagon10"}
+{"stage": "partA", "shape": "hexagon7"}
+{"stage": "partA", "shape": "diamond16"}
+{"stage": "partA", "shape": "circle12"}
+{"stage": "partA", "shape": "square21"}
+{"stage": "planted", "report": {"101": 64, "202": 64, "303": 64, "404": 64}}
+{"stage": "cell", "s": 0.3, "arm": "CA", "mode": "round", "floor": 11, "clean_bud_recall": 1.0, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_f1": 0.8624}
+{"stage": "cell", "s": 0.3, "arm": "PX", "mode": "round", "floor": 11, "clean_bud_recall": 1.0, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_f1": 0.791}
+{"stage": "cell", "s": 0.3, "arm": "PX", "mode": "floor", "floor": 10, "clean_bud_recall": 1.0, "true_sub_leak": {"passed": 11, "total": 112, "rate": 0.0982}, "clut_f1": 0.7807}
+{"stage": "cell", "s": 0.3, "arm": "PX", "mode": "ceil", "floor": 11, "clean_bud_recall": 1.0, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_f1": 0.791}
+{"stage": "cell", "s": 0.22, "arm": "CA", "mode": "round", "floor": 6, "clean_bud_recall": 0.9079, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_f1": 0.8445}
+{"stage": "cell", "s": 0.22, "arm": "PX", "mode": "round", "floor": 6, "clean_bud_recall": 1.0, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_f1": 0.8387}
+{"stage": "cell", "s": 0.22, "arm": "PX", "mode": "floor", "floor": 5, "clean_bud_recall": 1.0, "true_sub_leak": {"passed": 15, "total": 112, "rate": 0.1339}, "clut_f1": 0.7747}
+{"stage": "cell", "s": 0.22, "arm": "PX", "mode": "ceil", "floor": 6, "clean_bud_recall": 1.0, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_f1": 0.8387}
+{"stage": "cell", "s": 0.18, "arm": "CA", "mode": "round", "floor": 4, "clean_bud_recall": 0.7632, "true_sub_leak": {"passed": 0, "total": 112, "rate": 0.0}, "clut_f1": 0.8225}
+{"stage": "cell", "s": 0.18, "arm": "PX", "mode": "round", "floor": 4, "clean_bud_recall": 0.9342, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_f1": 0.8202}
+{"stage": "cell", "s": 0.18, "arm": "PX", "mode": "floor", "floor": 3, "clean_bud_recall": 0.9342, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_f1": 0.8202}
+{"stage": "cell", "s": 0.18, "arm": "PX", "mode": "ceil", "floor": 4, "clean_bud_recall": 0.9342, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_f1": 0.8202}
+{"stage": "cell", "s": 0.15, "arm": "CA", "mode": "round", "floor": 3, "clean_bud_recall": 0.2763, "true_sub_leak": {"passed": 1, "total": 112, "rate": 0.0089}, "clut_f1": 0.7518}
+{"stage": "cell", "s": 0.15, "arm": "PX", "mode": "round", "floor": 3, "clean_bud_recall": 0.5658, "true_sub_leak": {"passed": 5, "total": 112, "rate": 0.0446}, "clut_f1": 0.7743}
+{"stage": "cell", "s": 0.15, "arm": "PX", "mode": "floor", "floor": 2, "clean_bud_recall": 0.5658, "true_sub_leak": {"passed": 5, "total": 112, "rate": 0.0446}, "clut_f1": 0.7743}
+{"stage": "cell", "s": 0.15, "arm": "PX", "mode": "ceil", "floor": 3, "clean_bud_recall": 0.5658, "true_sub_leak": {"passed": 5, "total": 112, "rate": 0.0446}, "clut_f1": 0.7743}
+{"stage": "cell", "s": 0.12, "arm": "CA", "mode": "round", "floor": 2, "clean_bud_recall": 0.1184, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_f1": 0.6869}
+{"stage": "cell", "s": 0.12, "arm": "PX", "mode": "round", "floor": 2, "clean_bud_recall": 0.1184, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_f1": 0.6869}
+{"stage": "cell", "s": 0.12, "arm": "PX", "mode": "floor", "floor": 1, "clean_bud_recall": 0.1184, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_f1": 0.6869}
+{"stage": "cell", "s": 0.12, "arm": "PX", "mode": "ceil", "floor": 2, "clean_bud_recall": 0.1184, "true_sub_leak": {"passed": 6, "total": 112, "rate": 0.0536}, "clut_f1": 0.6869}
+{"stage": "cell", "s": 0.1, "arm": "CA", "mode": "round", "floor": 1, "clean_bud_recall": 0.0132, "true_sub_leak": {"passed": 2, "total": 112, "rate": 0.0179}, "clut_f1": 0.6849}
+{"stage": "cell", "s": 0.1, "arm": "PX", "mode": "round", "floor": 1, "clean_bud_recall": 0.0132, "true_sub_leak": {"passed": 2, "total": 112, "rate": 0.0179}, "clut_f1": 0.6849}
+{"stage": "cell", "s": 0.1, "arm": "PX", "mode": "floor", "floor": 1, "clean_bud_recall": 0.0132, "true_sub_leak": {"passed": 2, "total": 112, "rate": 0.0179}, "clut_f1": 0.6849}
+{"stage": "cell", "s": 0.1, "arm": "PX", "mode": "ceil", "floor": 2, "clean_bud_recall": 0.0132, "true_sub_leak": {"passed": 2, "total": 112, "rate": 0.0179}, "clut_f1": 0.6849}
+{"stage": "DONE", "out": "/home/hatch/workspace/github/tech-deep-dives/data/2026-12-08-downscale-pixelcount-bench.json"}
