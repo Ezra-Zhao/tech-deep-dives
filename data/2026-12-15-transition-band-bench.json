@@ -1,0 +1,4536 @@
+{
+  "detector": "color-segmentation-v0.1",
+  "base_params": {
+    "min_area": 120,
+    "bloom_area_min": 900,
+    "morph_kernel": 7
+  },
+  "bg_seeds": [
+    7001,
+    7002,
+    7003,
+    7004,
+    7005,
+    7006
+  ],
+  "reps": 24,
+  "prereg": "data/2026-12-15-transition-band-prereg.md",
+  "armA": {
+    "r11|rc=6|g=0": {
+      "n": 24,
+      "G": 12,
+      "g": 0,
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=6|g=1": {
+      "n": 24,
+      "G": 14,
+      "g": 1,
+      "merged_both_rate": 0.7083,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": false
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=6|g=2": {
+      "n": 24,
+      "G": 16,
+      "g": 2,
+      "merged_both_rate": 0.6667,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": false
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=9|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=9|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=9|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "merged_both_rate": 0.6667,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=12|g=0": {
+      "n": 24,
+      "G": 24,
+      "g": 0,
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=12|g=1": {
+      "n": 24,
+      "G": 26,
+      "g": 1,
+      "merged_both_rate": 0.875,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r11|rc=12|g=2": {
+      "n": 24,
+      "G": 28,
+      "g": 2,
+      "merged_both_rate": 0.7083,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=15|g=0": {
+      "n": 24,
+      "G": 30,
+      "g": 0,
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=15|g=1": {
+      "n": 24,
+      "G": 32,
+      "g": 1,
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|rc=15|g=2": {
+      "n": 24,
+      "G": 34,
+      "g": 2,
+      "merged_both_rate": 0.625,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": false
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=6|g=0": {
+      "n": 24,
+      "G": 12,
+      "g": 0,
+      "merged_both_rate": 0.5417,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|rc=6|g=1": {
+      "n": 24,
+      "G": 14,
+      "g": 1,
+      "merged_both_rate": 0.3333,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": false
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|rc=6|g=2": {
+      "n": 24,
+      "G": 16,
+      "g": 2,
+      "merged_both_rate": 0.25,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": false
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": false
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=9|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "merged_both_rate": 0.5833,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=9|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "merged_both_rate": 0.25,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": false
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": false
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": false
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=9|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "merged_both_rate": 0.3333,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": false
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=12|g=0": {
+      "n": 24,
+      "G": 24,
+      "g": 0,
+      "merged_both_rate": 0.625,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|rc=12|g=1": {
+      "n": 24,
+      "G": 26,
+      "g": 1,
+      "merged_both_rate": 0.5,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": false
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": false
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=12|g=2": {
+      "n": 24,
+      "G": 28,
+      "g": 2,
+      "merged_both_rate": 0.3333,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": false
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=15|g=0": {
+      "n": 24,
+      "G": 30,
+      "g": 0,
+      "merged_both_rate": 0.75,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|rc=15|g=1": {
+      "n": 24,
+      "G": 32,
+      "g": 1,
+      "merged_both_rate": 0.3333,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": false
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": false
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": false
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|rc=15|g=2": {
+      "n": 24,
+      "G": 34,
+      "g": 2,
+      "merged_both_rate": 0.1667,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": false
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": false
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": false
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    }
+  },
+  "armB": {
+    "r11|min|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "rot": 0,
+      "mode": "min",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|min|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "rot": 0,
+      "mode": "min",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|min|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "rot": 0,
+      "mode": "min",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|mid|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "rot": 45,
+      "mode": "mid",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|mid|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "rot": 45,
+      "mode": "mid",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|mid|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "rot": 45,
+      "mode": "mid",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|max|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "rot": 90,
+      "mode": "max",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|max|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "rot": 90,
+      "mode": "max",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r11|max|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "rot": 90,
+      "mode": "max",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|min|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "rot": 0,
+      "mode": "min",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|min|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "rot": 0,
+      "mode": "min",
+      "merged_both_rate": 0.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": false
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": false
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": false
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": false
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|min|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "rot": 0,
+      "mode": "min",
+      "merged_both_rate": 0.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": false
+        },
+        {
+          "rep": 1,
+          "merged_both": false
+        },
+        {
+          "rep": 2,
+          "merged_both": false
+        },
+        {
+          "rep": 3,
+          "merged_both": false
+        },
+        {
+          "rep": 4,
+          "merged_both": false
+        },
+        {
+          "rep": 5,
+          "merged_both": false
+        },
+        {
+          "rep": 6,
+          "merged_both": false
+        },
+        {
+          "rep": 7,
+          "merged_both": false
+        },
+        {
+          "rep": 8,
+          "merged_both": false
+        },
+        {
+          "rep": 9,
+          "merged_both": false
+        },
+        {
+          "rep": 10,
+          "merged_both": false
+        },
+        {
+          "rep": 11,
+          "merged_both": false
+        },
+        {
+          "rep": 12,
+          "merged_both": false
+        },
+        {
+          "rep": 13,
+          "merged_both": false
+        },
+        {
+          "rep": 14,
+          "merged_both": false
+        },
+        {
+          "rep": 15,
+          "merged_both": false
+        },
+        {
+          "rep": 16,
+          "merged_both": false
+        },
+        {
+          "rep": 17,
+          "merged_both": false
+        },
+        {
+          "rep": 18,
+          "merged_both": false
+        },
+        {
+          "rep": 19,
+          "merged_both": false
+        },
+        {
+          "rep": 20,
+          "merged_both": false
+        },
+        {
+          "rep": 21,
+          "merged_both": false
+        },
+        {
+          "rep": 22,
+          "merged_both": false
+        },
+        {
+          "rep": 23,
+          "merged_both": false
+        }
+      ]
+    },
+    "r15|mid|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "rot": 45,
+      "mode": "mid",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|mid|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "rot": 45,
+      "mode": "mid",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|mid|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "rot": 45,
+      "mode": "mid",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|max|g=0": {
+      "n": 24,
+      "G": 18,
+      "g": 0,
+      "rot": 90,
+      "mode": "max",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|max|g=1": {
+      "n": 24,
+      "G": 20,
+      "g": 1,
+      "rot": 90,
+      "mode": "max",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    },
+    "r15|max|g=2": {
+      "n": 24,
+      "G": 22,
+      "g": 2,
+      "rot": 90,
+      "mode": "max",
+      "merged_both_rate": 1.0,
+      "trials": [
+        {
+          "rep": 0,
+          "merged_both": true
+        },
+        {
+          "rep": 1,
+          "merged_both": true
+        },
+        {
+          "rep": 2,
+          "merged_both": true
+        },
+        {
+          "rep": 3,
+          "merged_both": true
+        },
+        {
+          "rep": 4,
+          "merged_both": true
+        },
+        {
+          "rep": 5,
+          "merged_both": true
+        },
+        {
+          "rep": 6,
+          "merged_both": true
+        },
+        {
+          "rep": 7,
+          "merged_both": true
+        },
+        {
+          "rep": 8,
+          "merged_both": true
+        },
+        {
+          "rep": 9,
+          "merged_both": true
+        },
+        {
+          "rep": 10,
+          "merged_both": true
+        },
+        {
+          "rep": 11,
+          "merged_both": true
+        },
+        {
+          "rep": 12,
+          "merged_both": true
+        },
+        {
+          "rep": 13,
+          "merged_both": true
+        },
+        {
+          "rep": 14,
+          "merged_both": true
+        },
+        {
+          "rep": 15,
+          "merged_both": true
+        },
+        {
+          "rep": 16,
+          "merged_both": true
+        },
+        {
+          "rep": 17,
+          "merged_both": true
+        },
+        {
+          "rep": 18,
+          "merged_both": true
+        },
+        {
+          "rep": 19,
+          "merged_both": true
+        },
+        {
+          "rep": 20,
+          "merged_both": true
+        },
+        {
+          "rep": 21,
+          "merged_both": true
+        },
+        {
+          "rep": 22,
+          "merged_both": true
+        },
+        {
+          "rep": 23,
+          "merged_both": true
+        }
+      ]
+    }
+  },
+  "extent_alone": {
+    "r11|rot0": {
+      "half_extent_x": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "areas": [
+        266.0,
+        266.0,
+        266.0,
+        266.0,
+        266.0,
+        266.0
+      ]
+    },
+    "r11|rot45": {
+      "half_extent_x": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "areas": [
+        261.0,
+        261.0,
+        261.0,
+        261.0,
+        261.0,
+        261.0
+      ]
+    },
+    "r11|rot90": {
+      "half_extent_x": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "areas": [
+        266.0,
+        266.0,
+        266.0,
+        266.0,
+        266.0,
+        266.0
+      ]
+    },
+    "r15|rot0": {
+      "half_extent_x": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "areas": [
+        454.0,
+        454.0,
+        454.0,
+        454.0,
+        454.0,
+        454.0
+      ]
+    },
+    "r15|rot45": {
+      "half_extent_x": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "areas": [
+        460.0,
+        460.0,
+        460.0,
+        460.0,
+        460.0,
+        460.0
+      ]
+    },
+    "r15|rot90": {
+      "half_extent_x": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "areas": [
+        458.0,
+        458.0,
+        458.0,
+        458.0,
+        458.0,
+        458.0
+      ]
+    }
+  }
+}
