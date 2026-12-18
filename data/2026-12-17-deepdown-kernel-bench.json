@@ -1,0 +1,1613 @@
+{
+  "base_params": {
+    "min_area": 120,
+    "bloom_area_min": 900,
+    "morph_kernel": 7
+  },
+  "scales": [
+    0.15,
+    0.12,
+    0.1
+  ],
+  "arms": [
+    "P",
+    "K1",
+    "U"
+  ],
+  "prereg": "data/2026-12-17-deepdown-kernel-prereg.md",
+  "plant_report": {
+    "101": 64,
+    "202": 64,
+    "303": 64,
+    "404": 64
+  },
+  "results": {
+    "s=0.15": {
+      "kernel_P": 3,
+      "floor_P": 3,
+      "bloom_min_P": 20,
+      "arms": {
+        "P": {
+          "clean": {
+            "tp": 153,
+            "fp": 1,
+            "fn": 57,
+            "precision": 0.9935,
+            "recall": 0.7286,
+            "f1": 0.8407,
+            "det_total": 154,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.2763,
+            "bloom_recall": 0.9851
+          },
+          "cluttered": {
+            "tp": 153,
+            "fp": 44,
+            "fn": 57,
+            "precision": 0.7766,
+            "recall": 0.7286,
+            "f1": 0.7518,
+            "det_total": 197,
+            "clutter_passed": 43,
+            "pass_true_subfloor": {
+              "passed": 1,
+              "total": 112,
+              "rate": 0.0089
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 16,
+              "rate": 0.0
+            },
+            "pass_radius_subfloor": {
+              "passed": 1,
+              "total": 128,
+              "rate": 0.0078
+            },
+            "pass_mid": {
+              "passed": 13,
+              "total": 64,
+              "rate": 0.2031
+            },
+            "pass_large": {
+              "passed": 29,
+              "total": 32,
+              "rate": 0.9062
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 1,
+                "total": 32,
+                "rate": 0.0312
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=7": {
+                "passed": 4,
+                "total": 32,
+                "rate": 0.125
+              },
+              "r=10": {
+                "passed": 9,
+                "total": 32,
+                "rate": 0.2812
+              },
+              "r=14": {
+                "passed": 29,
+                "total": 32,
+                "rate": 0.9062
+              }
+            },
+            "bud_recall": 0.2763,
+            "bloom_recall": 0.9851
+          },
+          "attribution": {
+            "seg_loss": 13,
+            "morph_loss": 25,
+            "floor_loss": 17,
+            "survives": 21,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0122,
+            0.0007,
+            0.0005,
+            0.0006
+          ],
+          "detect_median_s": 0.0006
+        },
+        "K1": {
+          "clean": {
+            "tp": 180,
+            "fp": 0,
+            "fn": 30,
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231,
+            "det_total": 180,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.6053,
+            "bloom_recall": 1.0
+          },
+          "cluttered": {
+            "tp": 180,
+            "fp": 63,
+            "fn": 30,
+            "precision": 0.7407,
+            "recall": 0.8571,
+            "f1": 0.7947,
+            "det_total": 243,
+            "clutter_passed": 63,
+            "pass_true_subfloor": {
+              "passed": 3,
+              "total": 112,
+              "rate": 0.0268
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 16,
+              "rate": 0.0
+            },
+            "pass_radius_subfloor": {
+              "passed": 3,
+              "total": 128,
+              "rate": 0.0234
+            },
+            "pass_mid": {
+              "passed": 31,
+              "total": 64,
+              "rate": 0.4844
+            },
+            "pass_large": {
+              "passed": 29,
+              "total": 32,
+              "rate": 0.9062
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 1,
+                "total": 32,
+                "rate": 0.0312
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=5": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=7": {
+                "passed": 4,
+                "total": 32,
+                "rate": 0.125
+              },
+              "r=10": {
+                "passed": 27,
+                "total": 32,
+                "rate": 0.8438
+              },
+              "r=14": {
+                "passed": 29,
+                "total": 32,
+                "rate": 0.9062
+              }
+            },
+            "bud_recall": 0.6053,
+            "bloom_recall": 1.0
+          },
+          "attribution": {
+            "seg_loss": 13,
+            "morph_loss": 0,
+            "floor_loss": 19,
+            "survives": 44,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0012,
+            0.0006,
+            0.0005,
+            0.0006
+          ],
+          "detect_median_s": 0.0006
+        },
+        "U": {
+          "clean": {
+            "tp": 209,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9952,
+            "f1": 0.9976,
+            "det_total": 209,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 1.0,
+            "bloom_recall": 0.9925
+          },
+          "cluttered": {
+            "tp": 209,
+            "fp": 123,
+            "fn": 1,
+            "precision": 0.6295,
+            "recall": 0.9952,
+            "f1": 0.7712,
+            "det_total": 332,
+            "clutter_passed": 123,
+            "pass_true_subfloor": {
+              "passed": 20,
+              "total": 112,
+              "rate": 0.1786
+            },
+            "pass_r6_square": {
+              "passed": 11,
+              "total": 16,
+              "rate": 0.6875
+            },
+            "pass_radius_subfloor": {
+              "passed": 31,
+              "total": 128,
+              "rate": 0.2422
+            },
+            "pass_mid": {
+              "passed": 60,
+              "total": 64,
+              "rate": 0.9375
+            },
+            "pass_large": {
+              "passed": 32,
+              "total": 32,
+              "rate": 1.0
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=4": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=5": {
+                "passed": 10,
+                "total": 32,
+                "rate": 0.3125
+              },
+              "r=6": {
+                "passed": 19,
+                "total": 32,
+                "rate": 0.5938
+              },
+              "r=7": {
+                "passed": 28,
+                "total": 32,
+                "rate": 0.875
+              },
+              "r=10": {
+                "passed": 32,
+                "total": 32,
+                "rate": 1.0
+              },
+              "r=14": {
+                "passed": 32,
+                "total": 32,
+                "rate": 1.0
+              }
+            },
+            "bud_recall": 1.0,
+            "bloom_recall": 0.9925
+          },
+          "attribution": {
+            "seg_loss": 0,
+            "morph_loss": 0,
+            "floor_loss": 0,
+            "survives": 76,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0141,
+            0.0102,
+            0.0092,
+            0.0102
+          ],
+          "detect_median_s": 0.0102
+        }
+      }
+    },
+    "s=0.12": {
+      "kernel_P": 3,
+      "floor_P": 2,
+      "bloom_min_P": 13,
+      "arms": {
+        "P": {
+          "clean": {
+            "tp": 136,
+            "fp": 3,
+            "fn": 74,
+            "precision": 0.9784,
+            "recall": 0.6476,
+            "f1": 0.7794,
+            "det_total": 139,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.1184,
+            "bloom_recall": 0.9477
+          },
+          "cluttered": {
+            "tp": 136,
+            "fp": 50,
+            "fn": 74,
+            "precision": 0.7312,
+            "recall": 0.6476,
+            "f1": 0.6869,
+            "det_total": 186,
+            "clutter_passed": 47,
+            "pass_true_subfloor": {
+              "passed": 6,
+              "total": 112,
+              "rate": 0.0536
+            },
+            "pass_r6_square": {
+              "passed": 1,
+              "total": 16,
+              "rate": 0.0625
+            },
+            "pass_radius_subfloor": {
+              "passed": 7,
+              "total": 128,
+              "rate": 0.0547
+            },
+            "pass_mid": {
+              "passed": 16,
+              "total": 64,
+              "rate": 0.25
+            },
+            "pass_large": {
+              "passed": 24,
+              "total": 32,
+              "rate": 0.75
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 3,
+                "total": 32,
+                "rate": 0.0938
+              },
+              "r=4": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=6": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=7": {
+                "passed": 4,
+                "total": 32,
+                "rate": 0.125
+              },
+              "r=10": {
+                "passed": 12,
+                "total": 32,
+                "rate": 0.375
+              },
+              "r=14": {
+                "passed": 24,
+                "total": 32,
+                "rate": 0.75
+              }
+            },
+            "bud_recall": 0.1184,
+            "bloom_recall": 0.9477
+          },
+          "attribution": {
+            "seg_loss": 40,
+            "morph_loss": 30,
+            "floor_loss": 0,
+            "survives": 6,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0007,
+            0.0005,
+            0.0004,
+            0.0004
+          ],
+          "detect_median_s": 0.0004
+        },
+        "K1": {
+          "clean": {
+            "tp": 159,
+            "fp": 0,
+            "fn": 51,
+            "precision": 1.0,
+            "recall": 0.7571,
+            "f1": 0.8618,
+            "det_total": 159,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.329,
+            "bloom_recall": 1.0
+          },
+          "cluttered": {
+            "tp": 159,
+            "fp": 53,
+            "fn": 51,
+            "precision": 0.75,
+            "recall": 0.7571,
+            "f1": 0.7536,
+            "det_total": 212,
+            "clutter_passed": 53,
+            "pass_true_subfloor": {
+              "passed": 8,
+              "total": 112,
+              "rate": 0.0714
+            },
+            "pass_r6_square": {
+              "passed": 1,
+              "total": 16,
+              "rate": 0.0625
+            },
+            "pass_radius_subfloor": {
+              "passed": 9,
+              "total": 128,
+              "rate": 0.0703
+            },
+            "pass_mid": {
+              "passed": 20,
+              "total": 64,
+              "rate": 0.3125
+            },
+            "pass_large": {
+              "passed": 24,
+              "total": 32,
+              "rate": 0.75
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 3,
+                "total": 32,
+                "rate": 0.0938
+              },
+              "r=4": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=5": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=6": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=7": {
+                "passed": 5,
+                "total": 32,
+                "rate": 0.1562
+              },
+              "r=10": {
+                "passed": 15,
+                "total": 32,
+                "rate": 0.4688
+              },
+              "r=14": {
+                "passed": 24,
+                "total": 32,
+                "rate": 0.75
+              }
+            },
+            "bud_recall": 0.329,
+            "bloom_recall": 1.0
+          },
+          "attribution": {
+            "seg_loss": 40,
+            "morph_loss": 0,
+            "floor_loss": 19,
+            "survives": 17,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0005,
+            0.0005,
+            0.0004,
+            0.0005
+          ],
+          "detect_median_s": 0.0005
+        },
+        "U": {
+          "clean": {
+            "tp": 208,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.9952,
+            "recall": 0.9905,
+            "f1": 0.9928,
+            "det_total": 209,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.9868,
+            "bloom_recall": 0.9925
+          },
+          "cluttered": {
+            "tp": 208,
+            "fp": 114,
+            "fn": 2,
+            "precision": 0.646,
+            "recall": 0.9905,
+            "f1": 0.782,
+            "det_total": 322,
+            "clutter_passed": 113,
+            "pass_true_subfloor": {
+              "passed": 17,
+              "total": 112,
+              "rate": 0.1518
+            },
+            "pass_r6_square": {
+              "passed": 9,
+              "total": 16,
+              "rate": 0.5625
+            },
+            "pass_radius_subfloor": {
+              "passed": 26,
+              "total": 128,
+              "rate": 0.2031
+            },
+            "pass_mid": {
+              "passed": 55,
+              "total": 64,
+              "rate": 0.8594
+            },
+            "pass_large": {
+              "passed": 32,
+              "total": 32,
+              "rate": 1.0
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=5": {
+                "passed": 9,
+                "total": 32,
+                "rate": 0.2812
+              },
+              "r=6": {
+                "passed": 17,
+                "total": 32,
+                "rate": 0.5312
+              },
+              "r=7": {
+                "passed": 23,
+                "total": 32,
+                "rate": 0.7188
+              },
+              "r=10": {
+                "passed": 32,
+                "total": 32,
+                "rate": 1.0
+              },
+              "r=14": {
+                "passed": 32,
+                "total": 32,
+                "rate": 1.0
+              }
+            },
+            "bud_recall": 0.9868,
+            "bloom_recall": 0.9925
+          },
+          "attribution": {
+            "seg_loss": 0,
+            "morph_loss": 0,
+            "floor_loss": 0,
+            "survives": 76,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0089,
+            0.0095,
+            0.0089,
+            0.0106
+          ],
+          "detect_median_s": 0.0092
+        }
+      }
+    },
+    "s=0.1": {
+      "kernel_P": 3,
+      "floor_P": 1,
+      "bloom_min_P": 9,
+      "arms": {
+        "P": {
+          "clean": {
+            "tp": 125,
+            "fp": 4,
+            "fn": 85,
+            "precision": 0.969,
+            "recall": 0.5952,
+            "f1": 0.7375,
+            "det_total": 129,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.0132,
+            "bloom_recall": 0.9254
+          },
+          "cluttered": {
+            "tp": 125,
+            "fp": 30,
+            "fn": 85,
+            "precision": 0.8065,
+            "recall": 0.5952,
+            "f1": 0.6849,
+            "det_total": 155,
+            "clutter_passed": 26,
+            "pass_true_subfloor": {
+              "passed": 2,
+              "total": 112,
+              "rate": 0.0179
+            },
+            "pass_r6_square": {
+              "passed": 2,
+              "total": 16,
+              "rate": 0.125
+            },
+            "pass_radius_subfloor": {
+              "passed": 4,
+              "total": 128,
+              "rate": 0.0312
+            },
+            "pass_mid": {
+              "passed": 9,
+              "total": 64,
+              "rate": 0.1406
+            },
+            "pass_large": {
+              "passed": 13,
+              "total": 32,
+              "rate": 0.4062
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=6": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=7": {
+                "passed": 4,
+                "total": 32,
+                "rate": 0.125
+              },
+              "r=10": {
+                "passed": 5,
+                "total": 32,
+                "rate": 0.1562
+              },
+              "r=14": {
+                "passed": 13,
+                "total": 32,
+                "rate": 0.4062
+              }
+            },
+            "bud_recall": 0.0132,
+            "bloom_recall": 0.9254
+          },
+          "attribution": {
+            "seg_loss": 68,
+            "morph_loss": 7,
+            "floor_loss": 0,
+            "survives": 1,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0005,
+            0.0006,
+            0.0003,
+            0.0004
+          ],
+          "detect_median_s": 0.0004
+        },
+        "K1": {
+          "clean": {
+            "tp": 161,
+            "fp": 1,
+            "fn": 49,
+            "precision": 0.9938,
+            "recall": 0.7667,
+            "f1": 0.8656,
+            "det_total": 162,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.3684,
+            "bloom_recall": 0.9925
+          },
+          "cluttered": {
+            "tp": 161,
+            "fp": 58,
+            "fn": 49,
+            "precision": 0.7352,
+            "recall": 0.7667,
+            "f1": 0.7506,
+            "det_total": 219,
+            "clutter_passed": 57,
+            "pass_true_subfloor": {
+              "passed": 12,
+              "total": 112,
+              "rate": 0.1071
+            },
+            "pass_r6_square": {
+              "passed": 2,
+              "total": 16,
+              "rate": 0.125
+            },
+            "pass_radius_subfloor": {
+              "passed": 14,
+              "total": 128,
+              "rate": 0.1094
+            },
+            "pass_mid": {
+              "passed": 20,
+              "total": 64,
+              "rate": 0.3125
+            },
+            "pass_large": {
+              "passed": 23,
+              "total": 32,
+              "rate": 0.7188
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 4,
+                "total": 32,
+                "rate": 0.125
+              },
+              "r=4": {
+                "passed": 3,
+                "total": 32,
+                "rate": 0.0938
+              },
+              "r=5": {
+                "passed": 3,
+                "total": 32,
+                "rate": 0.0938
+              },
+              "r=6": {
+                "passed": 4,
+                "total": 32,
+                "rate": 0.125
+              },
+              "r=7": {
+                "passed": 6,
+                "total": 32,
+                "rate": 0.1875
+              },
+              "r=10": {
+                "passed": 14,
+                "total": 32,
+                "rate": 0.4375
+              },
+              "r=14": {
+                "passed": 23,
+                "total": 32,
+                "rate": 0.7188
+              }
+            },
+            "bud_recall": 0.3684,
+            "bloom_recall": 0.9925
+          },
+          "attribution": {
+            "seg_loss": 68,
+            "morph_loss": 0,
+            "floor_loss": 0,
+            "survives": 8,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0004,
+            0.0004,
+            0.0005,
+            0.0004
+          ],
+          "detect_median_s": 0.0004
+        },
+        "U": {
+          "clean": {
+            "tp": 197,
+            "fp": 3,
+            "fn": 13,
+            "precision": 0.985,
+            "recall": 0.9381,
+            "f1": 0.961,
+            "det_total": 200,
+            "clutter_passed": 0,
+            "pass_true_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_r6_square": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_radius_subfloor": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_mid": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_large": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 0,
+              "rate": null
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=4": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=5": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=6": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=7": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=10": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              },
+              "r=14": {
+                "passed": 0,
+                "total": 0,
+                "rate": null
+              }
+            },
+            "bud_recall": 0.8289,
+            "bloom_recall": 1.0
+          },
+          "cluttered": {
+            "tp": 197,
+            "fp": 101,
+            "fn": 13,
+            "precision": 0.6611,
+            "recall": 0.9381,
+            "f1": 0.7756,
+            "det_total": 298,
+            "clutter_passed": 98,
+            "pass_true_subfloor": {
+              "passed": 12,
+              "total": 112,
+              "rate": 0.1071
+            },
+            "pass_r6_square": {
+              "passed": 6,
+              "total": 16,
+              "rate": 0.375
+            },
+            "pass_radius_subfloor": {
+              "passed": 18,
+              "total": 128,
+              "rate": 0.1406
+            },
+            "pass_mid": {
+              "passed": 48,
+              "total": 64,
+              "rate": 0.75
+            },
+            "pass_large": {
+              "passed": 32,
+              "total": 32,
+              "rate": 1.0
+            },
+            "pass_control": {
+              "passed": 0,
+              "total": 32,
+              "rate": 0.0
+            },
+            "pass_by_radius": {
+              "r=3": {
+                "passed": 0,
+                "total": 32,
+                "rate": 0.0
+              },
+              "r=4": {
+                "passed": 2,
+                "total": 32,
+                "rate": 0.0625
+              },
+              "r=5": {
+                "passed": 6,
+                "total": 32,
+                "rate": 0.1875
+              },
+              "r=6": {
+                "passed": 10,
+                "total": 32,
+                "rate": 0.3125
+              },
+              "r=7": {
+                "passed": 16,
+                "total": 32,
+                "rate": 0.5
+              },
+              "r=10": {
+                "passed": 32,
+                "total": 32,
+                "rate": 1.0
+              },
+              "r=14": {
+                "passed": 32,
+                "total": 32,
+                "rate": 1.0
+              }
+            },
+            "bud_recall": 0.8289,
+            "bloom_recall": 1.0
+          },
+          "attribution": {
+            "seg_loss": 0,
+            "morph_loss": 0,
+            "floor_loss": 12,
+            "survives": 64,
+            "total": 76
+          },
+          "detect_times_s": [
+            0.0099,
+            0.0085,
+            0.0078,
+            0.0083
+          ],
+          "detect_median_s": 0.0084
+        }
+      }
+    }
+  }
+}

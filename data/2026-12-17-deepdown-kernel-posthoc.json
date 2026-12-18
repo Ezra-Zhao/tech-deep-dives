@@ -1,0 +1,293 @@
+{
+  "s=0.15": {
+    "P": {
+      "bud_recall": 0.2763,
+      "bloom_recall": 0.9851,
+      "f1": 0.8407,
+      "precision": 0.9935,
+      "det_buds": 21,
+      "att_survives": 21,
+      "tolerance_gap": 0,
+      "attribution": {
+        "seg_loss": 13,
+        "morph_loss": 25,
+        "floor_loss": 17,
+        "survives": 21,
+        "total": 76
+      },
+      "lost_total": 55,
+      "morph_share_of_lost": 0.4545,
+      "seg_share_of_lost": 0.2364,
+      "clut_passed": 43,
+      "clut_true_subfloor": {
+        "passed": 1,
+        "total": 112,
+        "rate": 0.0089
+      },
+      "clut_precision": 0.7766,
+      "median_s": 0.0006
+    },
+    "K1": {
+      "bud_recall": 0.6053,
+      "bloom_recall": 1.0,
+      "f1": 0.9231,
+      "precision": 1.0,
+      "det_buds": 46,
+      "att_survives": 44,
+      "tolerance_gap": 2,
+      "attribution": {
+        "seg_loss": 13,
+        "morph_loss": 0,
+        "floor_loss": 19,
+        "survives": 44,
+        "total": 76
+      },
+      "lost_total": 32,
+      "morph_share_of_lost": 0.0,
+      "seg_share_of_lost": 0.4062,
+      "clut_passed": 63,
+      "clut_true_subfloor": {
+        "passed": 3,
+        "total": 112,
+        "rate": 0.0268
+      },
+      "clut_precision": 0.7407,
+      "median_s": 0.0006
+    },
+    "U": {
+      "bud_recall": 1.0,
+      "bloom_recall": 0.9925,
+      "f1": 0.9976,
+      "precision": 1.0,
+      "det_buds": 76,
+      "att_survives": 76,
+      "tolerance_gap": 0,
+      "attribution": {
+        "seg_loss": 0,
+        "morph_loss": 0,
+        "floor_loss": 0,
+        "survives": 76,
+        "total": 76
+      },
+      "lost_total": 0,
+      "morph_share_of_lost": null,
+      "seg_share_of_lost": null,
+      "clut_passed": 123,
+      "clut_true_subfloor": {
+        "passed": 20,
+        "total": 112,
+        "rate": 0.1786
+      },
+      "clut_precision": 0.6295,
+      "median_s": 0.0102
+    },
+    "P_replication_match": true,
+    "gain_K1_minus_P": 0.329,
+    "gain_U_minus_P": 0.7237,
+    "gain_U_minus_K1": 0.3947,
+    "time_ratio_U_over_P": 17.0,
+    "time_ratio_K1_over_P": 1.0
+  },
+  "s=0.12": {
+    "P": {
+      "bud_recall": 0.1184,
+      "bloom_recall": 0.9477,
+      "f1": 0.7794,
+      "precision": 0.9784,
+      "det_buds": 9,
+      "att_survives": 6,
+      "tolerance_gap": 3,
+      "attribution": {
+        "seg_loss": 40,
+        "morph_loss": 30,
+        "floor_loss": 0,
+        "survives": 6,
+        "total": 76
+      },
+      "lost_total": 70,
+      "morph_share_of_lost": 0.4286,
+      "seg_share_of_lost": 0.5714,
+      "clut_passed": 47,
+      "clut_true_subfloor": {
+        "passed": 6,
+        "total": 112,
+        "rate": 0.0536
+      },
+      "clut_precision": 0.7312,
+      "median_s": 0.0004
+    },
+    "K1": {
+      "bud_recall": 0.329,
+      "bloom_recall": 1.0,
+      "f1": 0.8618,
+      "precision": 1.0,
+      "det_buds": 25,
+      "att_survives": 17,
+      "tolerance_gap": 8,
+      "attribution": {
+        "seg_loss": 40,
+        "morph_loss": 0,
+        "floor_loss": 19,
+        "survives": 17,
+        "total": 76
+      },
+      "lost_total": 59,
+      "morph_share_of_lost": 0.0,
+      "seg_share_of_lost": 0.678,
+      "clut_passed": 53,
+      "clut_true_subfloor": {
+        "passed": 8,
+        "total": 112,
+        "rate": 0.0714
+      },
+      "clut_precision": 0.75,
+      "median_s": 0.0005
+    },
+    "U": {
+      "bud_recall": 0.9868,
+      "bloom_recall": 0.9925,
+      "f1": 0.9928,
+      "precision": 0.9952,
+      "det_buds": 75,
+      "att_survives": 76,
+      "tolerance_gap": -1,
+      "attribution": {
+        "seg_loss": 0,
+        "morph_loss": 0,
+        "floor_loss": 0,
+        "survives": 76,
+        "total": 76
+      },
+      "lost_total": 0,
+      "morph_share_of_lost": null,
+      "seg_share_of_lost": null,
+      "clut_passed": 113,
+      "clut_true_subfloor": {
+        "passed": 17,
+        "total": 112,
+        "rate": 0.1518
+      },
+      "clut_precision": 0.646,
+      "median_s": 0.0092
+    },
+    "P_replication_match": true,
+    "gain_K1_minus_P": 0.2106,
+    "gain_U_minus_P": 0.8684,
+    "gain_U_minus_K1": 0.6578,
+    "time_ratio_U_over_P": 23.0,
+    "time_ratio_K1_over_P": 1.25
+  },
+  "s=0.1": {
+    "P": {
+      "bud_recall": 0.0132,
+      "bloom_recall": 0.9254,
+      "f1": 0.7375,
+      "precision": 0.969,
+      "det_buds": 1,
+      "att_survives": 1,
+      "tolerance_gap": 0,
+      "attribution": {
+        "seg_loss": 68,
+        "morph_loss": 7,
+        "floor_loss": 0,
+        "survives": 1,
+        "total": 76
+      },
+      "lost_total": 75,
+      "morph_share_of_lost": 0.0933,
+      "seg_share_of_lost": 0.9067,
+      "clut_passed": 26,
+      "clut_true_subfloor": {
+        "passed": 2,
+        "total": 112,
+        "rate": 0.0179
+      },
+      "clut_precision": 0.8065,
+      "median_s": 0.0004
+    },
+    "K1": {
+      "bud_recall": 0.3684,
+      "bloom_recall": 0.9925,
+      "f1": 0.8656,
+      "precision": 0.9938,
+      "det_buds": 28,
+      "att_survives": 8,
+      "tolerance_gap": 20,
+      "attribution": {
+        "seg_loss": 68,
+        "morph_loss": 0,
+        "floor_loss": 0,
+        "survives": 8,
+        "total": 76
+      },
+      "lost_total": 68,
+      "morph_share_of_lost": 0.0,
+      "seg_share_of_lost": 1.0,
+      "clut_passed": 57,
+      "clut_true_subfloor": {
+        "passed": 12,
+        "total": 112,
+        "rate": 0.1071
+      },
+      "clut_precision": 0.7352,
+      "median_s": 0.0004
+    },
+    "U": {
+      "bud_recall": 0.8289,
+      "bloom_recall": 1.0,
+      "f1": 0.961,
+      "precision": 0.985,
+      "det_buds": 63,
+      "att_survives": 64,
+      "tolerance_gap": -1,
+      "attribution": {
+        "seg_loss": 0,
+        "morph_loss": 0,
+        "floor_loss": 12,
+        "survives": 64,
+        "total": 76
+      },
+      "lost_total": 12,
+      "morph_share_of_lost": 0.0,
+      "seg_share_of_lost": 0.0,
+      "clut_passed": 98,
+      "clut_true_subfloor": {
+        "passed": 12,
+        "total": 112,
+        "rate": 0.1071
+      },
+      "clut_precision": 0.6611,
+      "median_s": 0.0084
+    },
+    "P_replication_match": true,
+    "gain_K1_minus_P": 0.3552,
+    "gain_U_minus_P": 0.8157,
+    "gain_U_minus_K1": 0.4605,
+    "time_ratio_U_over_P": 21.0,
+    "time_ratio_K1_over_P": 1.0
+  },
+  "P7_verdict": {
+    "s=0.15": {
+      "U_ge_K1_all": true,
+      "U_gain_over_P": 0.7237,
+      "needed": 0.3,
+      "route_layer_holds": true
+    },
+    "s=0.12": {
+      "U_ge_K1_all": true,
+      "U_gain_over_P": 0.8684,
+      "needed": 0.3,
+      "route_layer_holds": true
+    },
+    "s=0.1": {
+      "U_ge_K1_all": true,
+      "U_gain_over_P": 0.8157,
+      "needed": 0.2,
+      "route_layer_holds": true
+    }
+  },
+  "checks": {
+    "P1_all_match": true,
+    "P4_K1_morph_zero_all": true
+  }
+}
