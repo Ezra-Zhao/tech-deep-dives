@@ -1,0 +1,107 @@
+{
+  "replication": {
+    "s=0.3": {
+      "cur": 1.0,
+      "old_2026_12_06": 1.0,
+      "match": true
+    },
+    "s=0.22": {
+      "cur": 0.9079,
+      "old_2026_12_06": 0.9079,
+      "match": true
+    },
+    "s=0.18": {
+      "cur": 0.7632,
+      "old_2026_12_06": 0.7632,
+      "match": true
+    },
+    "s=0.15": {
+      "cur": 0.2763,
+      "old_2026_12_06": 0.2763,
+      "match": true
+    },
+    "s=0.12": {
+      "cur": 0.1184,
+      "old_2026_12_06": 0.1184,
+      "match": true
+    },
+    "s=0.1": {
+      "cur": 0.0132,
+      "old_2026_12_06": 0.0132,
+      "match": true
+    }
+  },
+  "nearest": {
+    "s=0.3": {
+      "thr_round": 81,
+      "n_contours": 487,
+      "max_below": 54.0,
+      "min_at_above": 177.0,
+      "gap_below_to_thr": 27.0,
+      "gap_thr_to_above": 96.0,
+      "in_band_pm1": 0,
+      "in_band_pm2": 0,
+      "in_band_pm5": 0
+    },
+    "s=0.22": {
+      "thr_round": 44,
+      "n_contours": 468,
+      "max_below": 28.0,
+      "min_at_above": 91.5,
+      "gap_below_to_thr": 16.0,
+      "gap_thr_to_above": 47.5,
+      "in_band_pm1": 0,
+      "in_band_pm2": 0,
+      "in_band_pm5": 0
+    },
+    "s=0.18": {
+      "thr_round": 29,
+      "n_contours": 443,
+      "max_below": 22.0,
+      "min_at_above": 58.0,
+      "gap_below_to_thr": 7.0,
+      "gap_thr_to_above": 29.0,
+      "in_band_pm1": 0,
+      "in_band_pm2": 0,
+      "in_band_pm5": 0
+    },
+    "s=0.15": {
+      "thr_round": 20,
+      "n_contours": 351,
+      "max_below": 14.0,
+      "min_at_above": 39.0,
+      "gap_below_to_thr": 6.0,
+      "gap_thr_to_above": 19.0,
+      "in_band_pm1": 0,
+      "in_band_pm2": 0,
+      "in_band_pm5": 0
+    },
+    "s=0.12": {
+      "thr_round": 13,
+      "n_contours": 325,
+      "max_below": 7.0,
+      "min_at_above": 22.0,
+      "gap_below_to_thr": 6.0,
+      "gap_thr_to_above": 9.0,
+      "in_band_pm1": 0,
+      "in_band_pm2": 0,
+      "in_band_pm5": 0
+    },
+    "s=0.1": {
+      "thr_round": 9,
+      "n_contours": 284,
+      "max_below": 7.0,
+      "min_at_above": 12.0,
+      "gap_below_to_thr": 2.0,
+      "gap_thr_to_above": 3.0,
+      "in_band_pm1": 0,
+      "in_band_pm2": 1,
+      "in_band_pm5": 13
+    }
+  },
+  "migration_total": {
+    "clean_flips": 0,
+    "cluttered_flips": 0,
+    "missing": 0
+  }
+}
