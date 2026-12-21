@@ -1,0 +1,45 @@
+[P1] 31111 done
+[P1] 31212 done
+[P1] 31313 done
+[P1] 31414 done
+[P1] pooled_ref={'m7': {'ref': 3874.0, 'n': 209}, 'm3': {'ref': 3820.0, 'n': 209}, 'raw': {'ref': 3916.0, 'n': 210}} truth={'n_blooms': 133, 'median_r': 39.0, 'mean_r': 39.376, 'median_r2': 1521.0, 'mean_r2': 1578.32}
+[P2] 32111 done
+[P2] 32212 done
+[P2] 32313 done
+[P2] 32414 done
+[P2] pooled_ref={'m7': {'ref': 3668.0, 'n': 209}, 'm3': {'ref': 3616.0, 'n': 209}, 'raw': {'ref': 3804.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 39.0, 'mean_r': 38.774, 'median_r2': 1521.0, 'mean_r2': 1537.3}
+[P3] 33111 done
+[P3] 33212 done
+[P3] 33313 done
+[P3] 33414 done
+[P3] pooled_ref={'m7': {'ref': 3967.2, 'n': 208}, 'm3': {'ref': 3836.0, 'n': 209}, 'raw': {'ref': 3980.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 39.0, 'mean_r': 39.677, 'median_r2': 1521.0, 'mean_r2': 1611.12}
+[P4] 34111 done
+[P4] 34212 done
+[P4] 34313 done
+[P4] 34414 done
+[P4] pooled_ref={'m7': {'ref': 4087.2, 'n': 208}, 'm3': {'ref': 4008.0, 'n': 209}, 'raw': {'ref': 4144.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 40.0, 'mean_r': 39.707, 'median_r2': 1600.0, 'mean_r2': 1604.35}
+[P5] 35111 done
+[P5] 35212 done
+[P5] 35313 done
+[P5] 35414 done
+[P5] pooled_ref={'m7': {'ref': 3880.0, 'n': 209}, 'm3': {'ref': 3836.0, 'n': 209}, 'raw': {'ref': 3936.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 40.0, 'mean_r': 39.398, 'median_r2': 1600.0, 'mean_r2': 1585.88}
+[P6] 36111 done
+[P6] 36212 done
+[P6] 36313 done
+[P6] 36414 done
+[P6] pooled_ref={'m7': {'ref': 3932.0, 'n': 209}, 'm3': {'ref': 3842.0, 'n': 209}, 'raw': {'ref': 4052.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 40.0, 'mean_r': 39.338, 'median_r2': 1600.0, 'mean_r2': 1584.06}
+[P7] 37111 done
+[P7] 37212 done
+[P7] 37313 done
+[P7] 37414 done
+[P7] pooled_ref={'m7': {'ref': 3922.0, 'n': 209}, 'm3': {'ref': 3870.0, 'n': 209}, 'raw': {'ref': 4076.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 39.0, 'mean_r': 39.053, 'median_r2': 1521.0, 'mean_r2': 1559.1}
+[P8] 38111 done
+[P8] 38212 done
+[P8] 38313 done
+[P8] 38414 done
+[P8] pooled_ref={'m7': {'ref': 3740.0, 'n': 209}, 'm3': {'ref': 3686.0, 'n': 209}, 'raw': {'ref': 3896.0, 'n': 209}} truth={'n_blooms': 133, 'median_r': 38.0, 'mean_r': 38.985, 'median_r2': 1444.0, 'mean_r2': 1548.44}
+[scaling] k=1 done
+[scaling] k=2 done
+[scaling] k=4 done
+[scaling] k=8 done
+DONE /home/hatch/workspace/your_files/顶刊技术文章/data/2026-12-20-median-lottery-bench.json 12.5
