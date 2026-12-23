@@ -1,0 +1,39 @@
+{"stage": "backgrounds", "n": 6}
+{"stage": "extent_alone", "data": {"r11|rot0": {"half_extent_x": [7, 7, 7, 7, 7, 7], "areas": [266.0, 266.0, 266.0, 266.0, 266.0, 266.0]}, "r11|rot45": {"half_extent_x": [10, 10, 10, 10, 10, 10], "areas": [261.0, 261.0, 261.0, 261.0, 261.0, 261.0]}, "r13|rot0": {"half_extent_x": [8, 8, 8, 8, 8, 8], "areas": [352.0, 352.0, 352.0, 352.0, 352.0, 352.0]}, "r13|rot45": {"half_extent_x": [11, 11, 11, 11, 11, 11], "areas": [350.0, 350.0, 350.0, 350.0, 350.0, 350.0]}, "r15|rot0": {"half_extent_x": [9, 9, 9, 9, 9, 9], "areas": [454.0, 454.0, 454.0, 454.0, 454.0, 454.0]}, "r15|rot45": {"half_extent_x": [13, 13, 13, 13, 13, 13], "areas": [460.0, 460.0, 460.0, 460.0, 460.0, 460.0]}}}
+{"stage": "cell", "r": 11, "mode": "min", "g": 0, "mb": 1.0}
+{"stage": "cell", "r": 11, "mode": "min", "g": 1, "mb": 1.0}
+{"stage": "cell", "r": 11, "mode": "min", "g": 2, "mb": 1.0}
+{"stage": "cell", "r": 11, "mode": "min", "g": 3, "mb": 0.0}
+{"stage": "cell", "r": 11, "mode": "min", "g": 4, "mb": 0.0}
+{"stage": "cell", "r": 11, "mode": "min", "g": 5, "mb": 0.0}
+{"stage": "cell", "r": 11, "mode": "mid", "g": 0, "mb": 1.0}
+{"stage": "cell", "r": 11, "mode": "mid", "g": 1, "mb": 1.0}
+{"stage": "cell", "r": 11, "mode": "mid", "g": 2, "mb": 1.0}
+{"stage": "cell", "r": 11, "mode": "mid", "g": 3, "mb": 1.0}
+{"stage": "cell", "r": 11, "mode": "mid", "g": 4, "mb": 0.0}
+{"stage": "cell", "r": 11, "mode": "mid", "g": 5, "mb": 0.0}
+{"stage": "cell", "r": 13, "mode": "min", "g": 0, "mb": 1.0}
+{"stage": "cell", "r": 13, "mode": "min", "g": 1, "mb": 1.0}
+{"stage": "cell", "r": 13, "mode": "min", "g": 2, "mb": 0.0}
+{"stage": "cell", "r": 13, "mode": "min", "g": 3, "mb": 0.0}
+{"stage": "cell", "r": 13, "mode": "min", "g": 4, "mb": 0.0}
+{"stage": "cell", "r": 13, "mode": "min", "g": 5, "mb": 0.0}
+{"stage": "cell", "r": 13, "mode": "mid", "g": 0, "mb": 1.0}
+{"stage": "cell", "r": 13, "mode": "mid", "g": 1, "mb": 1.0}
+{"stage": "cell", "r": 13, "mode": "mid", "g": 2, "mb": 1.0}
+{"stage": "cell", "r": 13, "mode": "mid", "g": 3, "mb": 0.0}
+{"stage": "cell", "r": 13, "mode": "mid", "g": 4, "mb": 0.0}
+{"stage": "cell", "r": 13, "mode": "mid", "g": 5, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "min", "g": 0, "mb": 1.0}
+{"stage": "cell", "r": 15, "mode": "min", "g": 1, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "min", "g": 2, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "min", "g": 3, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "min", "g": 4, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "min", "g": 5, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "mid", "g": 0, "mb": 1.0}
+{"stage": "cell", "r": 15, "mode": "mid", "g": 1, "mb": 1.0}
+{"stage": "cell", "r": 15, "mode": "mid", "g": 2, "mb": 1.0}
+{"stage": "cell", "r": 15, "mode": "mid", "g": 3, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "mid", "g": 4, "mb": 0.0}
+{"stage": "cell", "r": 15, "mode": "mid", "g": 5, "mb": 0.0}
+{"stage": "DONE", "out": "/home/hatch/workspace/github/tech-deep-dives/data/2026-12-22-gact-step-bench.json"}
