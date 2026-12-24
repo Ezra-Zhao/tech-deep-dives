@@ -1,0 +1,27 @@
+{"stage": "backgrounds", "n": 6}
+{"stage": "extent_alone", "data": {"r13|min": {"half_extent_x": [8, 8, 8, 8, 8, 8], "areas": []}, "r13|mid": {"half_extent_x": [11, 11, 11, 11, 11, 11], "areas": []}, "r15|min": {"half_extent_x": [9, 9, 9, 9, 9, 9], "areas": []}, "r15|mid": {"half_extent_x": [13, 13, 13, 13, 13, 13], "areas": []}}}
+{"stage": "cell", "cell": "r13|min-mid|g=0", "mb": 1.0, "lb": 1.0, "rb": 1.0}
+{"stage": "cell", "cell": "r13|min-mid|g=1", "mb": 1.0, "lb": 1.0, "rb": 1.0}
+{"stage": "cell", "cell": "r13|min-mid|g=2", "mb": 0.0, "lb": 0.0, "rb": 1.0}
+{"stage": "cell", "cell": "r13|min-mid|g=3", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r13|min-mid|g=4", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r13|min-mid|g=5", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r13|mid-min|g=0", "mb": 1.0, "lb": 1.0, "rb": 1.0}
+{"stage": "cell", "cell": "r13|mid-min|g=1", "mb": 1.0, "lb": 1.0, "rb": 1.0}
+{"stage": "cell", "cell": "r13|mid-min|g=2", "mb": 0.0, "lb": 1.0, "rb": 0.0}
+{"stage": "cell", "cell": "r13|mid-min|g=3", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r13|mid-min|g=4", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r13|mid-min|g=5", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|min-mid|g=0", "mb": 1.0, "lb": 1.0, "rb": 1.0}
+{"stage": "cell", "cell": "r15|min-mid|g=1", "mb": 0.0, "lb": 0.0, "rb": 1.0}
+{"stage": "cell", "cell": "r15|min-mid|g=2", "mb": 0.0, "lb": 0.0, "rb": 1.0}
+{"stage": "cell", "cell": "r15|min-mid|g=3", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|min-mid|g=4", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|min-mid|g=5", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|mid-min|g=0", "mb": 1.0, "lb": 1.0, "rb": 1.0}
+{"stage": "cell", "cell": "r15|mid-min|g=1", "mb": 0.0, "lb": 1.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|mid-min|g=2", "mb": 0.0, "lb": 1.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|mid-min|g=3", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|mid-min|g=4", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "cell", "cell": "r15|mid-min|g=5", "mb": 0.0, "lb": 0.0, "rb": 0.0}
+{"stage": "DONE", "out": "/home/hatch/workspace/your_files/顶刊技术文章/data/2026-12-23-hetero-bridge-bench.json"}
