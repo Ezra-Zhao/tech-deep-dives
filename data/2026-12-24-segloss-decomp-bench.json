@@ -1,0 +1,766 @@
+{
+  "s": 0.1,
+  "prereg": "data/2026-12-24-segloss-decomp-prereg.md",
+  "wide_rule": "H +-8 (pink 117-178, yellow 10-48), S lower -20 (pink 30, white upper 90, yellow 60), V lower -20 (pink 30, white 150, yellow 60)",
+  "plant_report": {
+    "101": 64,
+    "202": 64,
+    "303": 64,
+    "404": 64
+  },
+  "arms": {
+    "AA": {
+      "attribution": {
+        "seg_loss": 68,
+        "morph_loss": 7,
+        "floor_loss": 0,
+        "survives": 1,
+        "total": 76
+      },
+      "clean": {
+        "tp": 125,
+        "fp": 4,
+        "fn": 85,
+        "precision": 0.969,
+        "recall": 0.5952,
+        "f1": 0.7375,
+        "det_total": 129,
+        "clutter_passed": 0,
+        "bud_recall": 0.0132,
+        "bloom_recall": 0.9254
+      },
+      "cluttered": {
+        "tp": 125,
+        "fp": 30,
+        "fn": 85,
+        "precision": 0.8065,
+        "recall": 0.5952,
+        "f1": 0.6849,
+        "det_total": 155,
+        "clutter_passed": 26,
+        "bud_recall": 0.0132,
+        "bloom_recall": 0.9254
+      }
+    },
+    "AN": {
+      "attribution": {
+        "seg_loss": 33,
+        "morph_loss": 43,
+        "floor_loss": 0,
+        "survives": 0,
+        "total": 76
+      },
+      "clean": {
+        "tp": 126,
+        "fp": 3,
+        "fn": 84,
+        "precision": 0.9767,
+        "recall": 0.6,
+        "f1": 0.7434,
+        "det_total": 129,
+        "clutter_passed": 0,
+        "bud_recall": 0.0,
+        "bloom_recall": 0.9403
+      },
+      "cluttered": {
+        "tp": 126,
+        "fp": 21,
+        "fn": 84,
+        "precision": 0.8571,
+        "recall": 0.6,
+        "f1": 0.7059,
+        "det_total": 147,
+        "clutter_passed": 18,
+        "bud_recall": 0.0,
+        "bloom_recall": 0.9403
+      }
+    },
+    "WA": {
+      "attribution": {
+        "seg_loss": 28,
+        "morph_loss": 25,
+        "floor_loss": 0,
+        "survives": 23,
+        "total": 76
+      },
+      "clean": {
+        "tp": 128,
+        "fp": 11,
+        "fn": 82,
+        "precision": 0.9209,
+        "recall": 0.6095,
+        "f1": 0.7335,
+        "det_total": 139,
+        "clutter_passed": 0,
+        "bud_recall": 0.2895,
+        "bloom_recall": 0.7911
+      },
+      "cluttered": {
+        "tp": 128,
+        "fp": 53,
+        "fn": 82,
+        "precision": 0.7072,
+        "recall": 0.6095,
+        "f1": 0.6547,
+        "det_total": 181,
+        "clutter_passed": 43,
+        "bud_recall": 0.2895,
+        "bloom_recall": 0.7911
+      }
+    },
+    "WN": {
+      "attribution": {
+        "seg_loss": 19,
+        "morph_loss": 54,
+        "floor_loss": 0,
+        "survives": 3,
+        "total": 76
+      },
+      "clean": {
+        "tp": 126,
+        "fp": 4,
+        "fn": 84,
+        "precision": 0.9692,
+        "recall": 0.6,
+        "f1": 0.7412,
+        "det_total": 130,
+        "clutter_passed": 0,
+        "bud_recall": 0.0395,
+        "bloom_recall": 0.9179
+      },
+      "cluttered": {
+        "tp": 126,
+        "fp": 22,
+        "fn": 84,
+        "precision": 0.8514,
+        "recall": 0.6,
+        "f1": 0.7039,
+        "det_total": 148,
+        "clutter_passed": 18,
+        "bud_recall": 0.0395,
+        "bloom_recall": 0.9179
+      }
+    }
+  },
+  "aa_segloss_diag": [
+    {
+      "scene": 101,
+      "obj_idx": 30,
+      "r": 14,
+      "win_std": 5,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 31,
+      "r": 11,
+      "win_std": 2,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 32,
+      "r": 14,
+      "win_std": 3,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 33,
+      "r": 15,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 34,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 8,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 35,
+      "r": 11,
+      "win_std": 3,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 36,
+      "r": 11,
+      "win_std": 3,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 37,
+      "r": 15,
+      "win_std": 4,
+      "win_wide": 8,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 38,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 39,
+      "r": 15,
+      "win_std": 4,
+      "win_wide": 10,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 41,
+      "r": 16,
+      "win_std": 4,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 42,
+      "r": 13,
+      "win_std": 4,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 43,
+      "r": 11,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 44,
+      "r": 11,
+      "win_std": 3,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 45,
+      "r": 13,
+      "win_std": 5,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 46,
+      "r": 16,
+      "win_std": 6,
+      "win_wide": 9,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 101,
+      "obj_idx": 47,
+      "r": 14,
+      "win_std": 3,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 36,
+      "r": 16,
+      "win_std": 4,
+      "win_wide": 9,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 37,
+      "r": 14,
+      "win_std": 4,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 38,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 39,
+      "r": 12,
+      "win_std": 2,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 40,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 41,
+      "r": 14,
+      "win_std": 4,
+      "win_wide": 8,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 42,
+      "r": 11,
+      "win_std": 3,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 43,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 44,
+      "r": 16,
+      "win_std": 5,
+      "win_wide": 9,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 45,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 46,
+      "r": 15,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 47,
+      "r": 14,
+      "win_std": 4,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 48,
+      "r": 11,
+      "win_std": 2,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 49,
+      "r": 16,
+      "win_std": 4,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 50,
+      "r": 13,
+      "win_std": 4,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 51,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 9,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 53,
+      "r": 11,
+      "win_std": 2,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 202,
+      "obj_idx": 54,
+      "r": 13,
+      "win_std": 1,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 28,
+      "r": 11,
+      "win_std": 1,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 30,
+      "r": 13,
+      "win_std": 4,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 31,
+      "r": 13,
+      "win_std": 4,
+      "win_wide": 9,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 32,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 33,
+      "r": 15,
+      "win_std": 4,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 34,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 35,
+      "r": 11,
+      "win_std": 2,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 36,
+      "r": 15,
+      "win_std": 5,
+      "win_wide": 8,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 37,
+      "r": 11,
+      "win_std": 4,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 38,
+      "r": 12,
+      "win_std": 2,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 39,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 40,
+      "r": 14,
+      "win_std": 3,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 41,
+      "r": 13,
+      "win_std": 4,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 42,
+      "r": 12,
+      "win_std": 1,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 303,
+      "obj_idx": 43,
+      "r": 14,
+      "win_std": 2,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 40,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 42,
+      "r": 11,
+      "win_std": 2,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 43,
+      "r": 11,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 44,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 45,
+      "r": 15,
+      "win_std": 5,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 46,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 47,
+      "r": 15,
+      "win_std": 6,
+      "win_wide": 10,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 48,
+      "r": 15,
+      "win_std": 5,
+      "win_wide": 8,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 51,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 52,
+      "r": 13,
+      "win_std": 2,
+      "win_wide": 8,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 53,
+      "r": 16,
+      "win_std": 3,
+      "win_wide": 9,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 54,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 55,
+      "r": 12,
+      "win_std": 2,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 56,
+      "r": 13,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 57,
+      "r": 11,
+      "win_std": 3,
+      "win_wide": 4,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 58,
+      "r": 14,
+      "win_std": 3,
+      "win_wide": 6,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 59,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 5,
+      "centre_hit_fullres": true
+    },
+    {
+      "scene": 404,
+      "obj_idx": 61,
+      "r": 12,
+      "win_std": 3,
+      "win_wide": 7,
+      "centre_hit_fullres": true
+    }
+  ],
+  "diag_summary": {
+    "n": 68,
+    "win_std_zero": 0,
+    "win_wide_zero": 0,
+    "win_std_positive": 68,
+    "centre_hit_fullres": 68
+  },
+  "u_arms": {
+    "LINEAR": {
+      "attribution": {
+        "seg_loss": 0,
+        "morph_loss": 0,
+        "floor_loss": 12,
+        "survives": 64,
+        "total": 76
+      },
+      "clean": {
+        "tp": 197,
+        "fp": 3,
+        "fn": 13,
+        "precision": 0.985,
+        "recall": 0.9381,
+        "f1": 0.961,
+        "det_total": 200,
+        "clutter_passed": 0,
+        "bud_recall": 0.8289,
+        "bloom_recall": 1.0
+      },
+      "cluttered": {
+        "tp": 197,
+        "fp": 101,
+        "fn": 13,
+        "precision": 0.6611,
+        "recall": 0.9381,
+        "f1": 0.7756,
+        "det_total": 298,
+        "clutter_passed": 98,
+        "bud_recall": 0.8289,
+        "bloom_recall": 1.0
+      }
+    },
+    "CUBIC": {
+      "attribution": {
+        "seg_loss": 0,
+        "morph_loss": 0,
+        "floor_loss": 0,
+        "survives": 76,
+        "total": 76
+      },
+      "clean": {
+        "tp": 209,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.9858,
+        "recall": 0.9952,
+        "f1": 0.9905,
+        "det_total": 212,
+        "clutter_passed": 0,
+        "bud_recall": 1.0,
+        "bloom_recall": 0.9925
+      },
+      "cluttered": {
+        "tp": 209,
+        "fp": 128,
+        "fn": 1,
+        "precision": 0.6202,
+        "recall": 0.9952,
+        "f1": 0.7642,
+        "det_total": 337,
+        "clutter_passed": 125,
+        "bud_recall": 1.0,
+        "bloom_recall": 0.9925
+      }
+    }
+  }
+}

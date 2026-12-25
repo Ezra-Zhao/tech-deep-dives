@@ -1,0 +1,9 @@
+{"stage": "planted", "report": {"101": 64, "202": 64, "303": 64, "404": 64}}
+{"stage": "arm", "arm": "AA", "attribution": {"seg_loss": 68, "morph_loss": 7, "floor_loss": 0, "survives": 1, "total": 76}, "clean_bud_recall": 0.0132, "clut_passed": 26, "clut_fp": 30}
+{"stage": "arm", "arm": "AN", "attribution": {"seg_loss": 33, "morph_loss": 43, "floor_loss": 0, "survives": 0, "total": 76}, "clean_bud_recall": 0.0, "clut_passed": 18, "clut_fp": 21}
+{"stage": "arm", "arm": "WA", "attribution": {"seg_loss": 28, "morph_loss": 25, "floor_loss": 0, "survives": 23, "total": 76}, "clean_bud_recall": 0.2895, "clut_passed": 43, "clut_fp": 53}
+{"stage": "arm", "arm": "WN", "attribution": {"seg_loss": 19, "morph_loss": 54, "floor_loss": 0, "survives": 3, "total": 76}, "clean_bud_recall": 0.0395, "clut_passed": 18, "clut_fp": 22}
+{"stage": "diag", "n": 68, "win_std_zero": 0, "win_wide_zero": 0, "win_std_positive": 68, "centre_hit_fullres": 68}
+{"stage": "u_arm", "arm": "LINEAR", "attribution": {"seg_loss": 0, "morph_loss": 0, "floor_loss": 12, "survives": 64, "total": 76}, "bud_recall": 0.8289}
+{"stage": "u_arm", "arm": "CUBIC", "attribution": {"seg_loss": 0, "morph_loss": 0, "floor_loss": 0, "survives": 76, "total": 76}, "bud_recall": 1.0}
+{"stage": "DONE", "out": "2026-12-24-segloss-decomp-bench.json"}
