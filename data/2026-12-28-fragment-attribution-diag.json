@@ -1,0 +1,158 @@
+[
+  {
+    "seed": 101,
+    "idx": 7,
+    "s": 0.15,
+    "floor": 3,
+    "kernel": 3,
+    "item": {
+      "r": 3,
+      "shape": "square",
+      "colour": "white",
+      "nominal_area": 25.0,
+      "cx": 499,
+      "cy": 454
+    },
+    "tol_px": 6.54,
+    "det_dist_px": 5.65,
+    "hit": true,
+    "det": {
+      "label": "bud",
+      "cx": 76.5,
+      "cy": 73.5,
+      "w": 5,
+      "h": 5
+    },
+    "det_to_nearest_gt_px": 7.04,
+    "nearest_gt": {
+      "label": "bud",
+      "r_scaled": 1.6
+    },
+    "det_to_nearest_other_clutter_px": 0.34,
+    "nearest_other_clutter": {
+      "idx": 50,
+      "r": 14,
+      "shape": "circle"
+    },
+    "own_centre_mask_pre": 0,
+    "own_centre_mask_post": 0,
+    "mask_px_7x7_post": 2
+  },
+  {
+    "seed": 101,
+    "idx": 7,
+    "s": 0.16,
+    "floor": 3,
+    "kernel": 3,
+    "item": {
+      "r": 3,
+      "shape": "square",
+      "colour": "white",
+      "nominal_area": 25.0,
+      "cx": 499,
+      "cy": 454
+    },
+    "tol_px": 6.58,
+    "det_dist_px": 6.09,
+    "hit": true,
+    "det": {
+      "label": "bud",
+      "cx": 81.5,
+      "cy": 78.5,
+      "w": 5,
+      "h": 5
+    },
+    "det_to_nearest_gt_px": 7.65,
+    "nearest_gt": {
+      "label": "bud",
+      "r_scaled": 1.8
+    },
+    "det_to_nearest_other_clutter_px": 0.23,
+    "nearest_other_clutter": {
+      "idx": 50,
+      "r": 14,
+      "shape": "circle"
+    },
+    "own_centre_mask_pre": 0,
+    "own_centre_mask_post": 0,
+    "mask_px_7x7_post": 2
+  },
+  {
+    "seed": 101,
+    "idx": 7,
+    "s": 0.17,
+    "floor": 3,
+    "kernel": 3,
+    "item": {
+      "r": 3,
+      "shape": "square",
+      "colour": "white",
+      "nominal_area": 25.0,
+      "cx": 499,
+      "cy": 454
+    },
+    "tol_px": 6.61,
+    "det_dist_px": 6.54,
+    "hit": true,
+    "det": {
+      "label": "bud",
+      "cx": 86.5,
+      "cy": 83.5,
+      "w": 5,
+      "h": 5
+    },
+    "det_to_nearest_gt_px": 8.25,
+    "nearest_gt": {
+      "label": "bud",
+      "r_scaled": 1.9
+    },
+    "det_to_nearest_other_clutter_px": 0.14,
+    "nearest_other_clutter": {
+      "idx": 50,
+      "r": 14,
+      "shape": "circle"
+    },
+    "own_centre_mask_pre": 0,
+    "own_centre_mask_post": 0,
+    "mask_px_7x7_post": 0
+  },
+  {
+    "seed": 202,
+    "idx": 30,
+    "s": 0.17,
+    "floor": 3,
+    "kernel": 3,
+    "item": {
+      "r": 6,
+      "shape": "square",
+      "colour": "pink",
+      "nominal_area": 121.0,
+      "cx": 741,
+      "cy": 756
+    },
+    "tol_px": 7.22,
+    "det_dist_px": 6.8,
+    "hit": true,
+    "det": {
+      "label": "bud",
+      "cx": 122.0,
+      "cy": 123.0,
+      "w": 4,
+      "h": 4
+    },
+    "det_to_nearest_gt_px": 9.19,
+    "nearest_gt": {
+      "label": "bud",
+      "r_scaled": 2.7
+    },
+    "det_to_nearest_other_clutter_px": 0.67,
+    "nearest_other_clutter": {
+      "idx": 42,
+      "r": 10,
+      "shape": "circle"
+    },
+    "own_centre_mask_pre": 255,
+    "own_centre_mask_post": 0,
+    "mask_px_7x7_post": 0
+  }
+]
