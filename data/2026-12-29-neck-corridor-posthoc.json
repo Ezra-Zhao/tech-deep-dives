@@ -1,0 +1,46 @@
+{
+  "by_rc": {
+    "6": {
+      "neck_deficit_raw_med": 313,
+      "neck_drop_med": 31
+    },
+    "8": {
+      "neck_deficit_raw_med": 324,
+      "neck_drop_med": 24
+    },
+    "10": {
+      "neck_deficit_raw_med": 328.5,
+      "neck_drop_med": 23.0
+    },
+    "12": {
+      "neck_deficit_raw_med": 330,
+      "neck_drop_med": 23
+    },
+    "14": {
+      "neck_deficit_raw_med": 304.0,
+      "neck_drop_med": 14.5
+    },
+    "16": {
+      "neck_deficit_raw_med": 260.5,
+      "neck_drop_med": 9.0
+    },
+    "18": {
+      "neck_deficit_raw_med": 240.5,
+      "neck_drop_med": 7.5
+    }
+  },
+  "by_g": {
+    "8": {
+      "neck_deficit_raw_med": 204.5
+    },
+    "16": {
+      "neck_deficit_raw_med": 300
+    },
+    "24": {
+      "neck_deficit_raw_med": 355.5
+    }
+  },
+  "spearman_closeint_neckdrop": 0.9994,
+  "neck_drop_pooled_med": 16,
+  "replication_mismatches_vs_main": 0
+}

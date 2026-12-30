@@ -1,0 +1,206 @@
+{
+  "n_trials": 504,
+  "n_merged": 431,
+  "p7_replication_mismatches": 0,
+  "by_rc": {
+    "6": {
+      "n": 35,
+      "deficit_raw_med": 3509,
+      "close_int_med": 31,
+      "deficit_drop_med": 31,
+      "deficit_ratio_med": 0.98
+    },
+    "8": {
+      "n": 47,
+      "deficit_raw_med": 3662,
+      "close_int_med": 24,
+      "deficit_drop_med": 24,
+      "deficit_ratio_med": 0.91
+    },
+    "10": {
+      "n": 62,
+      "deficit_raw_med": 3603.5,
+      "close_int_med": 23.0,
+      "deficit_drop_med": 23.0,
+      "deficit_ratio_med": 0.83
+    },
+    "12": {
+      "n": 71,
+      "deficit_raw_med": 4872,
+      "close_int_med": 23,
+      "deficit_drop_med": 23,
+      "deficit_ratio_med": 0.45
+    },
+    "14": {
+      "n": 72,
+      "deficit_raw_med": 7136.0,
+      "close_int_med": 14.5,
+      "deficit_drop_med": 14.5,
+      "deficit_ratio_med": 0.57
+    },
+    "16": {
+      "n": 72,
+      "deficit_raw_med": 7252.5,
+      "close_int_med": 9.0,
+      "deficit_drop_med": 9.0,
+      "deficit_ratio_med": 0.55
+    },
+    "18": {
+      "n": 72,
+      "deficit_raw_med": 7992.5,
+      "close_int_med": 7.5,
+      "deficit_drop_med": 8.0,
+      "deficit_ratio_med": 0.54
+    }
+  },
+  "p1_deficit_by_rc": [
+    3509,
+    3662,
+    3603.5,
+    4872,
+    7136.0,
+    7252.5,
+    7992.5
+  ],
+  "p1_rises": 5,
+  "p2_ratio_rc6": 0.98,
+  "p2_ratio_rc18": 0.54,
+  "p3_spearman_closeint_deficitdrop": 0.9992,
+  "p3_drop_over_cdcomb_median": 1.0,
+  "p3_drop_over_cdcomb_p10_p90": [
+    1.0,
+    1.0
+  ],
+  "spearman_closeint_deficitraw": 0.2503,
+  "p4_added_in_hull_pooled_frac": 1.0,
+  "p4_n_added_total": 9777,
+  "p5_n_single_component_merged": 131,
+  "p5_ncomp1_share_of_merged": 0.304,
+  "p5_by_rc": {
+    "6": {
+      "n": 8,
+      "sum_depth_med": 19.25,
+      "max_depth_med": 7.72,
+      "n_def_med": 12.5
+    },
+    "8": {
+      "n": 14,
+      "sum_depth_med": 17.29,
+      "max_depth_med": 8.16,
+      "n_def_med": 12.0
+    },
+    "10": {
+      "n": 16,
+      "sum_depth_med": 21.63,
+      "max_depth_med": 6.94,
+      "n_def_med": 14.0
+    },
+    "12": {
+      "n": 21,
+      "sum_depth_med": 23.3,
+      "max_depth_med": 7.44,
+      "n_def_med": 13
+    },
+    "14": {
+      "n": 24,
+      "sum_depth_med": 22.59,
+      "max_depth_med": 7.34,
+      "n_def_med": 13.0
+    },
+    "16": {
+      "n": 24,
+      "sum_depth_med": 22.11,
+      "max_depth_med": 6.69,
+      "n_def_med": 13.0
+    },
+    "18": {
+      "n": 24,
+      "sum_depth_med": 24.71,
+      "max_depth_med": 6.13,
+      "n_def_med": 16.0
+    }
+  },
+  "p5_sumdepth_seq": [
+    19.25,
+    17.29,
+    21.63,
+    23.3,
+    22.59,
+    22.11,
+    24.71
+  ],
+  "p5_rises": 3,
+  "p5_ndef_pooled_median": 14,
+  "by_g": {
+    "8": {
+      "n": 168,
+      "deficit_raw_med": 7275.0,
+      "close_int_med": 10.0
+    },
+    "16": {
+      "n": 151,
+      "deficit_raw_med": 3972,
+      "close_int_med": 16
+    },
+    "24": {
+      "n": 112,
+      "deficit_raw_med": 5111.5,
+      "close_int_med": 33.5
+    }
+  },
+  "p6_deficit_by_g": [
+    7275.0,
+    3972,
+    5111.5
+  ],
+  "deficit_close_med_by_rc": {
+    "6": 3475,
+    "8": 3628,
+    "10": 3571.5,
+    "12": 4826,
+    "14": 7104.5,
+    "16": 7227.0,
+    "18": 7976.0
+  },
+  "alone_def_sum_med_by_rc": {
+    "6": 6857,
+    "8": 7406,
+    "10": 8100.0,
+    "12": 11395,
+    "14": 14791.5,
+    "16": 15574.0,
+    "18": 16343.0
+  },
+  "removed_in_deficit_frac_median": 0.0,
+  "open_int_med": 6,
+  "deficit_raw_pooled_median": 4960,
+  "deficit_drop_pooled_median": 16,
+  "close_int_pooled_median": 16,
+  "cd_comb_pooled_median": 16,
+  "cd_alone_pooled_median": 0,
+  "drop_minus_closeint_median": 0,
+  "cell_G24_rc6": {
+    "n": 0,
+    "deficit_raw_med": null,
+    "close_int_med": null,
+    "deficit_drop_med": null
+  },
+  "cell_G8_rc18": {
+    "n": 24,
+    "deficit_raw_med": 8222.5,
+    "close_int_med": 4.0,
+    "deficit_drop_med": 4.0
+  },
+  "cell_G24_rc18": {
+    "n": 24,
+    "deficit_raw_med": 8312.5,
+    "close_int_med": 14.5,
+    "deficit_drop_med": 15.0
+  },
+  "cell_G8_rc6": {
+    "n": 24,
+    "deficit_raw_med": 7338.5,
+    "close_int_med": 26.5,
+    "deficit_drop_med": 26.5
+  }
+}
