@@ -1,0 +1,280 @@
+{
+  "n_trials": 504,
+  "resid_all_zero": true,
+  "ie_resid_all_zero": true,
+  "ov_ab_max": 2,
+  "triple_max": 2,
+  "n_merged": 426,
+  "merged_by_G": {
+    "8": [
+      168,
+      168
+    ],
+    "16": [
+      151,
+      168
+    ],
+    "24": [
+      107,
+      168
+    ]
+  },
+  "merged_by_pair": {
+    "11-14": [
+      0,
+      0
+    ],
+    "11-13": [
+      0,
+      0
+    ],
+    "12-14": [
+      0,
+      0
+    ],
+    "13-14": [
+      0,
+      0
+    ]
+  },
+  "n_merged_contour": 392,
+  "missing_contour_by_rc": {
+    "6": 34,
+    "8": 0,
+    "10": 0,
+    "12": 0,
+    "14": 0,
+    "16": 0,
+    "18": 0
+  },
+  "P2": {
+    "G8_dc_median": -115.75,
+    "G24_rc_le12_dc_median": 56.5,
+    "n_nominal": 35
+  },
+  "pooled_px": {
+    "overlap_med": 56.0,
+    "close_med": 15.0,
+    "open_med": 6.0,
+    "d_px_med": -33.5,
+    "overlap_mean": 98.10798122065728,
+    "close_mean": 22.863849765258216,
+    "open_mean": 6.032863849765258,
+    "d_px_mean": -69.21126760563381
+  },
+  "shares_mean_abs": {
+    "overlap": 0.7724752328848145,
+    "close": 0.18002365813987875,
+    "open": 0.047501108975306815
+  },
+  "dc": {
+    "median": -19.5,
+    "abs_median": 60.25,
+    "neg_share": 0.5790816326530612,
+    "pos_share": 0.41836734693877553,
+    "abs_p90": 212.5,
+    "abs_max": 346.5,
+    "rel_err_median": 0.05520313339989248
+  },
+  "by_G": {
+    "8": {
+      "n": 168,
+      "overlap_med": 133.0,
+      "close_med": 9.0,
+      "open_med": 7.0,
+      "d_px_med": -117.0,
+      "d_c_med": -115.75
+    },
+    "16": {
+      "n": 151,
+      "overlap_med": 47,
+      "close_med": 16,
+      "open_med": 6,
+      "d_px_med": -26,
+      "d_c_med": -8.0
+    },
+    "24": {
+      "n": 107,
+      "overlap_med": 13,
+      "close_med": 34,
+      "open_med": 5,
+      "d_px_med": 28,
+      "d_c_med": 45.0
+    }
+  },
+  "by_rc": {
+    "6": {
+      "n": 34,
+      "overlap_med": 5.0,
+      "close_med": 33.0,
+      "open_med": 8.0,
+      "d_px_med": 37.5,
+      "d_c_med": null,
+      "abs_dc_med": null
+    },
+    "8": {
+      "n": 46,
+      "overlap_med": 7.5,
+      "close_med": 29.0,
+      "open_med": 4.0,
+      "d_px_med": 24.0,
+      "d_c_med": 39.75,
+      "abs_dc_med": 39.75
+    },
+    "10": {
+      "n": 59,
+      "overlap_med": 25,
+      "close_med": 22,
+      "open_med": 5,
+      "d_px_med": 2,
+      "d_c_med": 25.0,
+      "abs_dc_med": 51.5
+    },
+    "12": {
+      "n": 71,
+      "overlap_med": 40,
+      "close_med": 21,
+      "open_med": 5,
+      "d_px_med": -17,
+      "d_c_med": 11.0,
+      "abs_dc_med": 55.0
+    },
+    "14": {
+      "n": 72,
+      "overlap_med": 89.5,
+      "close_med": 15.0,
+      "open_med": 6.0,
+      "d_px_med": -72.0,
+      "d_c_med": -42.25,
+      "abs_dc_med": 69.5
+    },
+    "16": {
+      "n": 72,
+      "overlap_med": 149.0,
+      "close_med": 10.0,
+      "open_med": 6.0,
+      "d_px_med": -133.5,
+      "d_c_med": -98.5,
+      "abs_dc_med": 108.75
+    },
+    "18": {
+      "n": 72,
+      "overlap_med": 220.5,
+      "close_med": 8.0,
+      "open_med": 8.0,
+      "d_px_med": -202.5,
+      "d_c_med": -163.0,
+      "abs_dc_med": 163.0
+    }
+  },
+  "by_pair": {
+    "11-14": {
+      "n": 108,
+      "overlap_med": 56.0,
+      "d_c_med": -27.0,
+      "abs_dc_med": 62.0,
+      "close_med": 15.0
+    },
+    "11-13": {
+      "n": 108,
+      "overlap_med": 62.5,
+      "d_c_med": -24.0,
+      "abs_dc_med": 62.5,
+      "close_med": 14.0
+    },
+    "12-14": {
+      "n": 105,
+      "overlap_med": 52,
+      "d_c_med": -5.0,
+      "abs_dc_med": 56.5,
+      "close_med": 16
+    },
+    "13-14": {
+      "n": 105,
+      "overlap_med": 56,
+      "d_c_med": -17.5,
+      "abs_dc_med": 60.0,
+      "close_med": 18
+    }
+  },
+  "P3": {
+    "n_overlap_pos": 403,
+    "share_large_gt_small": 0.575682382133995,
+    "share_equal": 0.15632754342431762,
+    "share_small_gt": 0.2679900744416873,
+    "diff_median_by_rc": {
+      "6": 0,
+      "8": 0,
+      "10": 0,
+      "12": 1.0,
+      "14": 6.5,
+      "16": 11.5,
+      "18": 20.0
+    },
+    "diff_median_by_pair": {
+      "11-14": 14.5,
+      "11-13": 8.5,
+      "12-14": 3,
+      "13-14": 0.0
+    },
+    "diff_median_by_G": {
+      "8": 10.0,
+      "16": 3.0,
+      "24": 0
+    },
+    "ov_small_med": 29,
+    "ov_large_med": 33
+  },
+  "side_sum_vs_overlap": {
+    "max_abs_diff": 0
+  },
+  "P4": {
+    "close_pos_share": 1.0,
+    "open_pos_share": 0.9953051643192489,
+    "close_med_by_rc": {
+      "6": 33.0,
+      "8": 29.0,
+      "10": 22,
+      "12": 21,
+      "14": 15.0,
+      "16": 10.0,
+      "18": 8.0
+    }
+  },
+  "nominal_zone": {
+    "n": 144,
+    "n_overlap_pos": 105,
+    "overlap_med": 2.0,
+    "overlap_max": 20
+  },
+  "bridge_c_median_by_rc": {
+    "6": null,
+    "8": 172.0,
+    "10": 286.0,
+    "12": 406.0,
+    "14": 572.0,
+    "16": 750.0,
+    "18": 952.0
+  },
+  "bud_area_c_median_by_r": {
+    "11": 264.25,
+    "12": 286.0,
+    "13": 348.0,
+    "14": 371.0
+  },
+  "spearman_dc_dpx": null,
+  "dc_sign_by_pair_G": {
+    "11-14/G8": -117.0,
+    "11-14/G16": -15.75,
+    "11-14/G24": 39.0,
+    "11-13/G8": -125.75,
+    "11-13/G16": -20.75,
+    "11-13/G24": 39.5,
+    "12-14/G8": -107.5,
+    "12-14/G16": -3.5,
+    "12-14/G24": 52.75,
+    "13-14/G8": -114.25,
+    "13-14/G16": -5.0,
+    "13-14/G24": 47.5
+  }
+}
